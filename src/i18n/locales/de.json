@@ -55,6 +55,10 @@
     "meditrack": {
       "title": "MediTrack",
       "description": "MediTrack ist eine Full-Stack-Webanwendung für Frauen 40+, um die Gesundheit selbst in die Hand zu nehmen — empfohlene medizinische Untersuchungen verfolgen, Termine verwalten, tägliche Ernährung überwachen, körperliche Aktivität protokollieren und Trinkziele im Blick behalten."
+    },
+    "art-portfolio": {
+      "title": "Kunstportfolio & Shop",
+      "description": "Ein vollständiges Kunstportfolio und Online-Shop für Original-Aquarell-, Acryl- und Digitalmalereien. Besucher können die Galerie durchstöbern, Produktdetails mit mehreren Bildern und Druckoptionen ansehen und direkt über die Seite bestellen. Enthält ein passwortgeschütztes Admin-Panel mit Bild-Upload und Drag-and-Drop-Sortierung."
     }
   }
 }

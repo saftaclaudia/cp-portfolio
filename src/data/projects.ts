@@ -1,6 +1,7 @@
 import type { Project } from "../types/project";
 import interactiveResumeImg from "../assets/projects/preview_interactive-resume.png";
 import meditrackImg from "../assets/projects/preview_meditrack.png";
+import artPortfolioImg from "../assets/projects/preview_art-portfolio.png";
 
 export const projects: Project[] = [
   {
@@ -62,5 +63,34 @@ export const projects: Project[] = [
     liveUrl: "https://meditrack-app-six.vercel.app",
     githubUrl: "https://github.com/saftaclaudia/meditrack-app",
     image: meditrackImg,
+  },
+  {
+    id: "project-3",
+    slug: "art-portfolio",
+    tech: [
+      {
+        category: "Frontend",
+        items: [
+          "React 19 + Vite",
+          "Tailwind CSS",
+          "React Router v7",
+          "Framer Motion",
+          "@dnd-kit (drag & drop)",
+          "React Helmet Async",
+          "Lucide React",
+        ],
+      },
+      {
+        category: "Backend & Services",
+        items: [
+          "Supabase (PostgreSQL, Auth, Storage)",
+          "Row Level Security (RLS)",
+          "EmailJS",
+        ],
+      },
+    ],
+    liveUrl: "https://art-portfolio-smoky.vercel.app",
+    githubUrl: "https://github.com/saftaclaudia/art-portfolio",
+    image: artPortfolioImg,
   },
 ];
