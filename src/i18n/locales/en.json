@@ -228,7 +228,7 @@
     "title": "From psychology to frontend development",
     "paragraphs": [
       "I'm a frontend developer with a background in organisational psychology. Years of working with people — and looking after a public institution's website along the way — made me curious about how good interfaces are built, so I turned that curiosity into a new career.",
-      "In 2025 I completed an accredited Frontend Developer programme at SkillBrain, then joined a fintech internship where I shipped React and TypeScript features for a real loan platform and was recognised as one of the top-performing interns.",
+      "In 2025 I completed the Frontend Developer course at SkillBrain, then joined a fintech internship where I shipped React and TypeScript features for a real loan platform and was recognised as one of the top-performing interns. In 2026 I took the programme's accredited final exam.",
       "Since then I've designed, built and deployed full-stack products on my own: a health platform for women over 40 and a live online shop for my paintings. I care about accessible, human-centred interfaces — understanding users is exactly where psychology and frontend meet."
     ],
     "strengths": [
@@ -340,10 +340,11 @@
       },
       {
         "period": "May – Oct 2025",
-        "role": "Frontend Developer — Accredited Diploma",
+        "role": "Frontend Developer — Accredited Programme",
         "org": "SkillBrain",
         "bullets": [
-          "React, JavaScript, HTML5, CSS3, component architecture, responsive design, Git, Vite, Tailwind CSS"
+          "React, JavaScript, HTML5, CSS3, component architecture, responsive design, Git, Vite, Tailwind CSS",
+          "Accredited final exam taken in 2026 — diploma pending"
         ]
       },
       {

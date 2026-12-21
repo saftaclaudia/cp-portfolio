@@ -228,7 +228,7 @@
     "title": "Von der Psychologie zur Frontend-Entwicklung",
     "paragraphs": [
       "Ich bin Frontend-Entwicklerin mit einem Hintergrund in Organisationspsychologie. Jahrelange Arbeit mit Menschen – und nebenbei die Betreuung der Website einer öffentlichen Einrichtung – haben mich neugierig gemacht, wie gute Oberflächen entstehen. Aus dieser Neugier habe ich einen neuen Beruf gemacht.",
-      "2025 habe ich das akkreditierte Frontend-Developer-Programm bei SkillBrain abgeschlossen und danach ein Fintech-Praktikum absolviert, in dem ich React- und TypeScript-Features für eine echte Kreditplattform umgesetzt habe – und als eine der leistungsstärksten Praktikantinnen ausgezeichnet wurde.",
+      "2025 habe ich den Frontend-Developer-Kurs bei SkillBrain abgeschlossen und danach ein Fintech-Praktikum absolviert, in dem ich React- und TypeScript-Features für eine echte Kreditplattform umgesetzt habe – und als eine der leistungsstärksten Praktikantinnen ausgezeichnet wurde. 2026 habe ich die akkreditierte Abschlussprüfung des Programms abgelegt.",
       "Seitdem habe ich eigenständig Full-Stack-Produkte konzipiert, entwickelt und veröffentlicht: eine Gesundheitsplattform für Frauen über 40 und einen Online-Shop für meine Bilder. Mir sind barrierearme, menschenzentrierte Oberflächen wichtig – genau dort treffen sich Psychologie und Frontend."
     ],
     "strengths": [
@@ -340,10 +340,11 @@
       },
       {
         "period": "Mai – Okt. 2025",
-        "role": "Frontend Developer – akkreditiertes Diplom",
+        "role": "Frontend Developer – akkreditiertes Programm",
         "org": "SkillBrain",
         "bullets": [
-          "React, JavaScript, HTML5, CSS3, Komponentenarchitektur, Responsive Design, Git, Vite, Tailwind CSS"
+          "React, JavaScript, HTML5, CSS3, Komponentenarchitektur, Responsive Design, Git, Vite, Tailwind CSS",
+          "Akkreditierte Abschlussprüfung 2026 abgelegt – Diplom ausstehend"
         ]
       },
       {
