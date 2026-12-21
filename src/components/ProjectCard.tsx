@@ -14,7 +14,7 @@ function ProjectCard({ project }: ProjectCardProps) {
   return (
     <Link
       to={`/projects/${project.slug}`}
-      className="group block rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-800 hover:border-mint-500 dark:hover:border-mint-500 hover:-translate-y-1 hover:shadow-xl dark:hover:shadow-mint-700/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-950 transition-all duration-300"
+      className="group block rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-800 hover:border-mint-500 dark:hover:border-mint-500 hover:-translate-y-1 hover:shadow-xl dark:hover:shadow-mint-700/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-950 transition-all duration-300"
     >
       <div className="relative aspect-[16/10] bg-mint-50 dark:bg-gray-800 overflow-hidden">
         {project.image ? (
@@ -36,7 +36,7 @@ function ProjectCard({ project }: ProjectCardProps) {
           </div>
         )}
 
-        <div className="absolute top-4 right-4 w-10 h-10 rounded-full bg-coral-500 text-white flex items-center justify-center shadow-lg opacity-0 scale-75 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300">
+        <div className="absolute top-4 right-4 w-10 h-10 rounded-full bg-coral-500 text-gray-900 flex items-center justify-center shadow-lg opacity-0 scale-75 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300">
           <ArrowUpRight size={20} />
         </div>
       </div>
@@ -52,7 +52,7 @@ function ProjectCard({ project }: ProjectCardProps) {
           {previewTags.map((tag) => (
             <span
               key={tag}
-              className="text-xs font-medium bg-mint-100 dark:bg-gray-800 text-mint-700 dark:text-mint-300 px-2.5 py-1 rounded-full"
+              className="text-xs font-medium bg-mint-100 dark:bg-gray-800 text-mint-800 dark:text-mint-300 px-2.5 py-1 rounded-full"
             >
               {tag}
             </span>

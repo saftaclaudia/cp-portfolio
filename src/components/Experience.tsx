@@ -22,7 +22,7 @@ function Timeline({
   return (
     <div>
       <h3 className="flex items-center gap-3 text-xl font-bold text-gray-900 dark:text-white mb-8">
-        <span className="w-10 h-10 rounded-xl bg-mint-100 dark:bg-gray-800 text-mint-700 dark:text-mint-300 flex items-center justify-center">
+        <span className="w-10 h-10 rounded-xl bg-mint-100 dark:bg-gray-800 text-mint-800 dark:text-mint-300 flex items-center justify-center">
           <Icon size={20} />
         </span>
         {title}
@@ -35,7 +35,7 @@ function Timeline({
               aria-hidden
               className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-mint-500 ring-4 ring-gray-50 dark:ring-gray-950"
             />
-            <p className="text-sm font-semibold text-coral-500 dark:text-coral-300 mb-1">
+            <p className="text-sm font-semibold text-mint-800 dark:text-mint-300 mb-1">
               {entry.period}
             </p>
             <h4 className="text-lg font-bold text-gray-900 dark:text-white leading-snug">
@@ -45,7 +45,7 @@ function Timeline({
               {entry.org}
             </p>
             {entry.project && (
-              <p className="text-sm text-mint-700 dark:text-mint-300 font-medium mt-0.5">
+              <p className="text-sm text-mint-800 dark:text-mint-300 font-medium mt-0.5">
                 {entry.project}
               </p>
             )}
@@ -83,7 +83,7 @@ function Experience() {
 
   return (
     <section id="experience" className="px-8 py-24 max-w-6xl mx-auto scroll-mt-24">
-      <p className="text-coral-500 dark:text-coral-300 font-semibold text-sm tracking-wide uppercase text-center mb-3">
+      <p className="text-mint-800 dark:text-mint-300 font-semibold text-sm tracking-wide uppercase text-center mb-3">
         {t("experience.eyebrow")}
       </p>
       <h2 className="text-4xl font-bold text-gray-900 dark:text-white text-center mb-2">

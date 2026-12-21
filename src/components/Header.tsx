@@ -54,8 +54,8 @@ function NavLinks({ onNavigate }: { onNavigate?: () => void }) {
             onClick={onNavigate}
             className={
               active
-                ? "w-fit rounded-sm text-gray-900 dark:text-white font-medium border-b-2 border-mint-500 pb-0.5 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
-                : "w-fit rounded-sm text-gray-600 dark:text-gray-300 font-medium border-b-2 border-transparent pb-0.5 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
+                ? "w-fit rounded-sm text-gray-900 dark:text-white font-medium border-b-2 border-mint-500 pb-0.5 hover:text-mint-800 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
+                : "w-fit rounded-sm text-gray-600 dark:text-gray-300 font-medium border-b-2 border-transparent pb-0.5 hover:text-mint-800 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
             }
           >
             {t(item.key)}
@@ -78,7 +78,7 @@ function SocialLinks() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={social.label}
-            className="rounded-sm text-gray-700 dark:text-gray-300 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
+            className="rounded-sm text-gray-700 dark:text-gray-300 hover:text-mint-800 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
           >
             <Icon size={20} />
           </a>
@@ -95,7 +95,7 @@ function LanguageToggle() {
   return (
     <button
       onClick={toggleLanguage}
-      className="rounded-sm flex items-center gap-1 text-gray-700 dark:text-gray-300 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
+      className="rounded-sm flex items-center gap-1 text-gray-700 dark:text-gray-300 hover:text-mint-800 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
       aria-label={t("a11y.toggleLanguage")}
     >
       <Globe size={20} />
@@ -113,7 +113,7 @@ function ThemeToggle() {
   return (
     <button
       onClick={toggleTheme}
-      className="rounded-sm text-gray-700 dark:text-gray-300 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
+      className="rounded-sm text-gray-700 dark:text-gray-300 hover:text-mint-800 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
       aria-label={t("a11y.toggleTheme")}
     >
       {isDark ? <Sun size={20} /> : <Moon size={20} />}
@@ -134,7 +134,7 @@ function Header() {
           aria-expanded={isMenuOpen}
           aria-controls="mobile-menu"
           aria-label={isMenuOpen ? t("a11y.closeMenu") : t("a11y.openMenu")}
-          className="rounded-sm text-gray-900 dark:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500"
+          className="rounded-sm text-gray-900 dark:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700"
         >
           {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>

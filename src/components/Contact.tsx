@@ -84,7 +84,7 @@ function Contact() {
 
   return (
     <section id="contact" className="px-8 py-24 max-w-2xl mx-auto">
-      <p className="text-coral-500 dark:text-coral-300 font-semibold text-sm tracking-wide uppercase text-center mb-3">
+      <p className="text-mint-800 dark:text-mint-300 font-semibold text-sm tracking-wide uppercase text-center mb-3">
         {t("contact.eyebrow")}
       </p>
       <h2 className="text-4xl font-bold text-gray-900 dark:text-white text-center mb-2">
@@ -96,7 +96,7 @@ function Contact() {
 
       <div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl shadow-xl p-8 sm:p-10">
         {isSubmitted && (
-          <div className="bg-mint-100 dark:bg-gray-800 text-mint-700 dark:text-mint-300 px-4 py-3 rounded-lg mb-6 text-center">
+          <div className="bg-mint-100 dark:bg-gray-800 text-mint-800 dark:text-mint-300 px-4 py-3 rounded-lg mb-6 text-center">
             {t("contact.success")}
           </div>
         )}
@@ -129,7 +129,7 @@ function Contact() {
                 type="text"
                 value={formData.name}
                 onChange={(e) => handleChange("name", e.target.value)}
-                className="w-full pl-11 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 text-gray-900 dark:text-white hover:border-mint-500 dark:hover:border-mint-300 focus:outline-none focus:ring-2 focus:ring-mint-500 focus:border-mint-500 transition-colors"
+                className="w-full pl-11 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 text-gray-900 dark:text-white hover:border-mint-500 dark:hover:border-mint-300 focus:outline-none focus:ring-2 focus:ring-mint-700 focus:border-mint-500 transition-colors"
               />
             </div>
             {errors.name && (
@@ -153,7 +153,7 @@ function Contact() {
                 type="email"
                 value={formData.email}
                 onChange={(e) => handleChange("email", e.target.value)}
-                className="w-full pl-11 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 text-gray-900 dark:text-white hover:border-mint-500 dark:hover:border-mint-300 focus:outline-none focus:ring-2 focus:ring-mint-500 focus:border-mint-500 transition-colors"
+                className="w-full pl-11 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 text-gray-900 dark:text-white hover:border-mint-500 dark:hover:border-mint-300 focus:outline-none focus:ring-2 focus:ring-mint-700 focus:border-mint-500 transition-colors"
               />
             </div>
             {errors.email && (
@@ -177,7 +177,7 @@ function Contact() {
                 rows={5}
                 value={formData.message}
                 onChange={(e) => handleChange("message", e.target.value)}
-                className="w-full pl-11 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 text-gray-900 dark:text-white hover:border-mint-500 dark:hover:border-mint-300 focus:outline-none focus:ring-2 focus:ring-mint-500 focus:border-mint-500 transition-colors"
+                className="w-full pl-11 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 text-gray-900 dark:text-white hover:border-mint-500 dark:hover:border-mint-300 focus:outline-none focus:ring-2 focus:ring-mint-700 focus:border-mint-500 transition-colors"
               />
             </div>
             {errors.message && (
@@ -188,7 +188,7 @@ function Contact() {
           <button
             type="submit"
             disabled={isSending}
-            className="bg-coral-500 text-white px-6 py-3 rounded-lg font-medium hover:bg-coral-700 disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-gray-900 transition-colors"
+            className="bg-coral-500 text-gray-900 px-6 py-3 rounded-lg font-medium hover:bg-coral-400 disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-gray-900 transition-colors"
           >
             {isSending ? "..." : t("contact.send")}
           </button>

@@ -21,7 +21,7 @@ function HireCta() {
         <div className="flex flex-wrap justify-center gap-4">
           <Link
             to="/contact"
-            className="group inline-flex items-center gap-2 bg-coral-500 text-white px-7 py-3.5 rounded-lg font-medium hover:bg-coral-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 transition-colors"
+            className="group inline-flex items-center gap-2 bg-coral-500 text-gray-900 px-7 py-3.5 rounded-lg font-medium hover:bg-coral-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 transition-colors"
           >
             {t("hire.cta")}
             <ArrowRight
@@ -32,7 +32,7 @@ function HireCta() {
           <a
             href="/cv.pdf"
             download
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-lg font-medium text-white border border-white/30 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
+            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-lg font-medium text-white border border-white/30 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
           >
             <Download size={18} />
             {t("hire.cv")}

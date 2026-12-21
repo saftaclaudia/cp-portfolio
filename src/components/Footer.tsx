@@ -33,7 +33,7 @@ function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.label}
-                  className="rounded-sm text-gray-500 dark:text-gray-400 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
+                  className="rounded-sm text-gray-500 dark:text-gray-400 hover:text-mint-800 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
                 >
                   <Icon size={18} />
                 </a>

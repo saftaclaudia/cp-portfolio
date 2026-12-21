@@ -38,7 +38,7 @@ function About() {
 
   return (
     <section id="about" className="px-8 py-24 max-w-6xl mx-auto scroll-mt-24">
-      <p className="text-coral-500 dark:text-coral-300 font-semibold text-sm tracking-wide uppercase text-center mb-3">
+      <p className="text-mint-800 dark:text-mint-300 font-semibold text-sm tracking-wide uppercase text-center mb-3">
         {t("about.eyebrow")}
       </p>
       <h2 className="text-4xl font-bold text-gray-900 dark:text-white text-center mb-14">
@@ -60,7 +60,7 @@ function About() {
             <Quote
               size={28}
               aria-hidden
-              className="absolute left-5 top-6 text-coral-500 dark:text-coral-300"
+              className="absolute left-5 top-6 text-mint-800 dark:text-mint-300"
             />
             <blockquote className="text-gray-900 dark:text-white text-lg font-medium italic">
               “{t("about.quote.text")}”
@@ -95,14 +95,14 @@ function About() {
             ))}
           </ul>
           <p className="flex items-center gap-2 text-sm text-gray-700 dark:text-gray-300 mb-4">
-            <MapPin size={16} className="text-coral-500 dark:text-coral-300" />
+            <MapPin size={16} className="text-mint-800 dark:text-mint-300" />
             {t("about.lookingFor.location")}
           </p>
           <div className="mb-6 pt-4 border-t border-mint-300/70 dark:border-gray-800">
             <h4 className="flex items-center gap-2 text-sm font-semibold text-gray-900 dark:text-white mb-2">
               <Languages
                 size={16}
-                className="text-coral-500 dark:text-coral-300"
+                className="text-mint-800 dark:text-mint-300"
               />
               {t("about.lookingFor.languagesTitle")}
             </h4>
@@ -122,7 +122,7 @@ function About() {
           <div className="flex flex-wrap gap-3">
             <Link
               to="/contact"
-              className="group inline-flex items-center gap-2 bg-coral-500 text-white px-5 py-2.5 rounded-lg font-medium hover:bg-coral-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 focus-visible:ring-offset-2 transition-colors"
+              className="group inline-flex items-center gap-2 bg-coral-500 text-gray-900 px-5 py-2.5 rounded-lg font-medium hover:bg-coral-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 focus-visible:ring-offset-2 transition-colors"
             >
               {t("about.lookingFor.cta")}
               <ArrowRight
@@ -133,7 +133,7 @@ function About() {
             <a
               href="/cv.pdf"
               download
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg font-medium text-gray-900 dark:text-white border border-gray-900/20 dark:border-white/30 hover:bg-gray-900/5 dark:hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg font-medium text-gray-900 dark:text-white border border-gray-900/20 dark:border-white/30 hover:bg-gray-900/5 dark:hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
             >
               <Download size={16} />
               {t("about.lookingFor.cv")}
@@ -150,7 +150,7 @@ function About() {
               key={strength.title}
               className="p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 hover:border-mint-500 dark:hover:border-mint-500 transition-colors"
             >
-              <span className="w-10 h-10 mb-4 rounded-xl bg-mint-100 dark:bg-gray-800 text-mint-700 dark:text-mint-300 flex items-center justify-center">
+              <span className="w-10 h-10 mb-4 rounded-xl bg-mint-100 dark:bg-gray-800 text-mint-800 dark:text-mint-300 flex items-center justify-center">
                 <Icon size={20} />
               </span>
               <h3 className="font-bold text-gray-900 dark:text-white mb-1.5">

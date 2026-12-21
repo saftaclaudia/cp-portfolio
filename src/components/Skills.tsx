@@ -107,7 +107,7 @@ function Skills() {
 
   return (
     <section id="skills" className="px-8 py-24 max-w-6xl mx-auto">
-      <p className="text-coral-500 dark:text-coral-300 font-semibold text-sm tracking-wide uppercase text-center mb-3">
+      <p className="text-mint-800 dark:text-mint-300 font-semibold text-sm tracking-wide uppercase text-center mb-3">
         {t("skills.eyebrow")}
       </p>
       <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-2 text-center">
@@ -135,7 +135,7 @@ function Skills() {
               }`}
             >
               <div className="flex items-center gap-3 mb-5">
-                <span className="w-10 h-10 rounded-xl bg-mint-100 dark:bg-gray-800 text-mint-700 dark:text-mint-300 flex items-center justify-center">
+                <span className="w-10 h-10 rounded-xl bg-mint-100 dark:bg-gray-800 text-mint-800 dark:text-mint-300 flex items-center justify-center">
                   <GroupIcon size={20} />
                 </span>
                 <h3 className="text-lg font-bold text-gray-900 dark:text-white">
@@ -154,7 +154,7 @@ function Skills() {
                       <Icon
                         size={16}
                         aria-hidden
-                        className="text-mint-700 dark:text-mint-300"
+                        className="text-mint-800 dark:text-mint-300"
                       />
                       {skill.label}
                     </li>

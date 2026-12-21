@@ -18,7 +18,7 @@ function NotFoundPage() {
       </p>
       <Link
         to="/"
-        className="inline-flex items-center gap-2 bg-coral-500 text-white px-6 py-3 rounded-lg font-medium hover:bg-coral-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-950 transition-colors"
+        className="inline-flex items-center gap-2 bg-coral-500 text-gray-900 px-6 py-3 rounded-lg font-medium hover:bg-coral-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-950 transition-colors"
       >
         <ArrowLeft size={18} />
         {t("notFound.backHome")}

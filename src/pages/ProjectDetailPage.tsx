@@ -50,9 +50,9 @@ function ProjectDetailPage() {
   const stats = t(`${base}.stats`, { returnObjects: true }) as Stat[];
 
   const primaryButtonClass =
-    "flex items-center gap-2 bg-coral-500 text-white px-6 py-3 rounded-lg font-medium hover:bg-coral-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-950 transition-colors";
+    "flex items-center gap-2 bg-coral-500 text-gray-900 px-6 py-3 rounded-lg font-medium hover:bg-coral-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-50 dark:focus-visible:ring-offset-gray-950 transition-colors";
   const secondaryButtonClass =
-    "rounded-sm flex items-center gap-2 text-gray-900 dark:text-white font-medium underline underline-offset-4 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors";
+    "rounded-sm flex items-center gap-2 text-gray-900 dark:text-white font-medium underline underline-offset-4 hover:text-mint-800 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors";
 
   const links = (
     <div className="flex flex-wrap items-center gap-6">
@@ -83,7 +83,7 @@ function ProjectDetailPage() {
     <article className="max-w-4xl mx-auto px-8 py-16">
       <Link
         to="/#projects"
-        className="group rounded-sm inline-flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors mb-8"
+        className="group rounded-sm inline-flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400 hover:text-mint-800 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors mb-8"
       >
         <ArrowLeft
           size={16}
@@ -93,7 +93,7 @@ function ProjectDetailPage() {
       </Link>
 
       <header className="mb-10">
-        <p className="text-coral-500 dark:text-coral-300 font-semibold text-sm tracking-wide uppercase mb-2">
+        <p className="text-mint-800 dark:text-mint-300 font-semibold text-sm tracking-wide uppercase mb-2">
           {t("projectDetail.eyebrow")}
         </p>
         <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-4">
@@ -145,7 +145,7 @@ function ProjectDetailPage() {
               key={stat.label}
               className="rounded-xl bg-mint-100 dark:bg-gray-900 dark:border dark:border-gray-800 px-4 py-5 text-center"
             >
-              <p className="text-3xl font-extrabold text-mint-700 dark:text-mint-300">
+              <p className="text-3xl font-extrabold text-mint-800 dark:text-mint-300">
                 {stat.value}
               </p>
               <p className="text-sm text-gray-700 dark:text-gray-400 mt-1">
@@ -173,7 +173,7 @@ function ProjectDetailPage() {
             >
               <CheckCircle2
                 size={20}
-                className="mt-0.5 shrink-0 text-mint-700 dark:text-mint-300"
+                className="mt-0.5 shrink-0 text-mint-800 dark:text-mint-300"
               />
               {item}
             </li>
@@ -189,7 +189,7 @@ function ProjectDetailPage() {
               key={challenge.title}
               className="flex gap-4 sm:gap-5 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 sm:p-6"
             >
-              <span className="w-9 h-9 shrink-0 rounded-full bg-coral-100 dark:bg-coral-500/15 text-coral-700 dark:text-coral-300 font-bold flex items-center justify-center">
+              <span className="w-9 h-9 shrink-0 rounded-full bg-mint-100 dark:bg-mint-500/15 text-mint-800 dark:text-mint-300 font-bold flex items-center justify-center">
                 {index + 1}
               </span>
               <div>
@@ -215,7 +215,7 @@ function ProjectDetailPage() {
             >
               <Lightbulb
                 size={20}
-                className="mt-0.5 shrink-0 text-coral-500 dark:text-coral-300"
+                className="mt-0.5 shrink-0 text-mint-800 dark:text-mint-300"
               />
               {item}
             </li>
@@ -234,7 +234,7 @@ function ProjectDetailPage() {
               {group.items.map((techName) => (
                 <span
                   key={techName}
-                  className="text-sm font-medium bg-mint-100 dark:bg-gray-800 text-mint-700 dark:text-mint-300 px-3 py-1.5 rounded-full"
+                  className="text-sm font-medium bg-mint-100 dark:bg-gray-800 text-mint-800 dark:text-mint-300 px-3 py-1.5 rounded-full"
                 >
                   {techName}
                 </span>
@@ -251,7 +251,7 @@ function ProjectDetailPage() {
       {nextProject.slug !== project.slug && (
         <Link
           to={`/projects/${nextProject.slug}`}
-          className="group flex items-center justify-between gap-4 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 hover:border-mint-500 dark:hover:border-mint-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
+          className="group flex items-center justify-between gap-4 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 hover:border-mint-500 dark:hover:border-mint-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
         >
           <div>
             <p className="text-xs font-semibold uppercase tracking-wide text-gray-400 dark:text-gray-500 mb-1">
@@ -263,7 +263,7 @@ function ProjectDetailPage() {
           </div>
           <ArrowRight
             size={24}
-            className="text-mint-700 dark:text-mint-300 transition-transform group-hover:translate-x-1"
+            className="text-mint-800 dark:text-mint-300 transition-transform group-hover:translate-x-1"
           />
         </Link>
       )}

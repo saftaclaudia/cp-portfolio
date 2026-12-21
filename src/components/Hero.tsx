@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { Sparkles } from "lucide-react";
+import { Sparkles, Download } from "lucide-react";
 import { SiReact, SiTypescript } from "react-icons/si";
 import profilePhoto from "../assets/profile.webp";
 
@@ -10,10 +10,10 @@ function Hero() {
     <section className="relative isolate overflow-hidden">
       <div
         aria-hidden
-        className="absolute inset-0 -z-10 bg-mint-500 dark:bg-mint-700 [clip-path:polygon(0_0,100%_0,100%_70%,0_100%)]"
+        className="absolute inset-0 -z-10 bg-gradient-to-br from-mint-500 via-mint-400 to-mint-300 dark:from-mint-900 dark:via-mint-900 dark:to-mint-800 [clip-path:polygon(0_0,100%_0,100%_70%,0_100%)]"
       />
 
-      <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-16 px-8 py-24 max-w-6xl mx-auto min-h-[85vh]">
+      <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-16 px-8 py-16 md:py-20 max-w-6xl mx-auto min-h-[70vh]">
         <div className="relative flex justify-center items-center group">
           <div className="w-[min(70vw,22rem)] h-[min(70vw,22rem)] rounded-full overflow-hidden ring-4 ring-white dark:ring-gray-900 shadow-xl transition-transform duration-500 group-hover:scale-105">
             <img
@@ -66,7 +66,7 @@ function Hero() {
           </div>
 
           <div className="absolute top-6 -left-6 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-full pl-2.5 pr-4 py-2 shadow-md hidden sm:flex items-center gap-2">
-            <SiReact size={16} className="text-mint-700 dark:text-mint-300" />
+            <SiReact size={16} className="text-mint-800 dark:text-mint-300" />
             <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
               React
             </span>
@@ -75,7 +75,7 @@ function Hero() {
           <div className="absolute bottom-8 -right-6 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-full pl-2.5 pr-4 py-2 shadow-md hidden sm:flex items-center gap-2">
             <SiTypescript
               size={16}
-              className="text-mint-700 dark:text-mint-300"
+              className="text-mint-800 dark:text-mint-300"
             />
             <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
               TypeScript
@@ -97,20 +97,21 @@ function Hero() {
             {t("hero.description")}
           </p>
 
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center gap-4 sm:gap-6">
             <a
               href="https://interactive-resume-ochre.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-coral-500 text-white px-7 py-3.5 rounded-lg font-medium hover:bg-coral-700 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-mint-500 dark:focus-visible:ring-offset-mint-700 transition-all duration-200 inline-block shadow-lg shadow-coral-500/30"
+              className="bg-coral-500 text-gray-900 whitespace-nowrap px-6 sm:px-7 py-3.5 rounded-lg font-medium hover:bg-coral-400 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-mint-400 dark:focus-visible:ring-offset-mint-900 transition-all duration-200 inline-block shadow-lg shadow-coral-500/30"
             >
               {t("hero.resume")}
             </a>
             <a
               href="/cv.pdf"
               download
-              className="rounded-lg text-gray-900 dark:text-white font-medium px-7 py-3.5 border border-gray-900/20 dark:border-white/30 hover:bg-gray-900/10 dark:hover:bg-white/10 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-all duration-200 inline-block"
+              className="inline-flex items-center gap-2 whitespace-nowrap rounded-lg font-medium px-6 sm:px-7 py-3.5 bg-white text-gray-900 border border-white shadow-lg shadow-gray-900/10 hover:bg-gray-50 dark:bg-gray-800 dark:text-white dark:border-gray-600 dark:shadow-black/40 dark:hover:bg-gray-700 dark:hover:border-mint-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-all duration-200"
             >
+              <Download size={18} />
               {t("hero.downloadCv")}
             </a>
           </div>
