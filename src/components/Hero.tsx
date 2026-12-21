@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Sparkles } from "lucide-react";
 import { SiReact, SiTypescript } from "react-icons/si";
-import profilePhoto from "../assets/profile.jpg";
+import profilePhoto from "../assets/profile.webp";
 
 function Hero() {
   const { t } = useTranslation();
@@ -19,6 +19,9 @@ function Hero() {
             <img
               src={profilePhoto}
               alt={t("hero.name")}
+              width={720}
+              height={720}
+              fetchPriority="high"
               className="w-full h-full object-cover"
             />
           </div>

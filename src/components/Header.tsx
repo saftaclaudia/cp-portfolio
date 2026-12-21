@@ -129,7 +129,9 @@ function Header() {
       <div className="md:hidden flex items-center justify-between py-4 px-6">
         <Logo />
         <button
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
+          onClick={() => setIsMenuOpen((open) => !open)}
+          aria-expanded={isMenuOpen}
+          aria-controls="mobile-menu"
           aria-label={isMenuOpen ? t("a11y.closeMenu") : t("a11y.openMenu")}
           className="rounded-sm text-gray-900 dark:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500"
         >
@@ -137,17 +139,25 @@ function Header() {
         </button>
       </div>
 
-      {isMenuOpen && (
-        <div className="md:hidden flex flex-col gap-5 px-6 pb-6">
-          <NavLinks onNavigate={() => setIsMenuOpen(false)} />
+      <div
+        id="mobile-menu"
+        inert={!isMenuOpen}
+        className={`md:hidden grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
+          isMenuOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+        }`}
+      >
+        <div className="overflow-hidden">
+          <div className="flex flex-col gap-5 px-6 pb-6">
+            <NavLinks onNavigate={() => setIsMenuOpen(false)} />
 
-          <div className="flex items-center gap-5 pt-4 mt-2 -mx-6 px-6 border-t border-gray-200 dark:border-gray-800">
-            <SocialLinks />
-            <LanguageToggle />
-            <ThemeToggle />
+            <div className="flex items-center gap-5 pt-4 mt-2 -mx-6 px-6 border-t border-gray-200 dark:border-gray-800">
+              <SocialLinks />
+              <LanguageToggle />
+              <ThemeToggle />
+            </div>
           </div>
         </div>
-      )}
+      </div>
 
       <div className="hidden md:grid grid-cols-3 items-center py-6 px-8">
         <nav className="flex gap-6">

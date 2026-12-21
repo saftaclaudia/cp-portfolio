@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { scrollBehavior } from "../utils/scroll";
 
 function ScrollToHash() {
   const location = useLocation();
@@ -10,13 +11,13 @@ function ScrollToHash() {
       const element = document.getElementById(id);
       if (element) {
         setTimeout(() => {
-          element.scrollIntoView({ behavior: "smooth" });
+          element.scrollIntoView({ behavior: scrollBehavior() });
         }, 0);
       } else {
         window.scrollTo(0, 0);
       }
     } else {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: scrollBehavior() });
     }
   }, [location]);
 

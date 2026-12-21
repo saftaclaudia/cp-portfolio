@@ -10,6 +10,7 @@ import ContactPage from "./pages/ContactPage";
 import ScrollToHash from "./components/ScrollToHash";
 import Footer from "./components/Footer";
 import BackToTop from "./components/BackToTop";
+import NotFoundPage from "./pages/NotFoundPage";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
                 <Route path="/" element={<Home />} />
                 <Route path="/contact" element={<ContactPage />} />
                 <Route path="/projects/:slug" element={<ProjectDetailPage />} />
+                <Route path="*" element={<NotFoundPage />} />
               </Routes>
             </main>
             <Footer />

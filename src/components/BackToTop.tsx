@@ -1,6 +1,7 @@
 import { ArrowUp } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { scrollBehavior } from "../utils/scroll";
 
 function BackToTop() {
   const { t } = useTranslation();
@@ -19,7 +20,7 @@ function BackToTop() {
   }, []);
 
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: scrollBehavior() });
   };
 
   if (!isVisible) return null;

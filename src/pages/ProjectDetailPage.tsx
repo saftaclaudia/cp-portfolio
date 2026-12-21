@@ -1,8 +1,9 @@
-import { useParams, Link, Navigate } from "react-router-dom";
+import { useParams, Link } from "react-router-dom";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa6";
 import { projects } from "../data/projects";
 import { useTranslation } from "react-i18next";
+import NotFoundPage from "./NotFoundPage";
 
 function ProjectDetailPage() {
   const { t } = useTranslation();
@@ -10,7 +11,7 @@ function ProjectDetailPage() {
   const project = projects.find((p) => p.slug === slug);
 
   if (!project) {
-    return <Navigate to="/" replace />;
+    return <NotFoundPage />;
   }
 
   const primaryButtonClass =
@@ -36,6 +37,8 @@ function ProjectDetailPage() {
           <img
             src={project.image}
             alt={t(`projects.${project.slug}.title`)}
+            width={1600}
+            height={900}
             className="w-full h-auto"
           />
         </div>

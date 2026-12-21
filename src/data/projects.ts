@@ -1,11 +1,42 @@
 import type { Project } from "../types/project";
-import interactiveResumeImg from "../assets/projects/preview_interactive-resume.png";
-import meditrackImg from "../assets/projects/preview_meditrack.png";
-import artPortfolioImg from "../assets/projects/preview_art-portfolio.png";
+import interactiveResumeImg from "../assets/projects/preview_interactive-resume.webp";
+import meditrackImg from "../assets/projects/preview_meditrack.webp";
+import artPortfolioImg from "../assets/projects/preview_art-portfolio.webp";
 
 export const projects: Project[] = [
   {
     id: "project-1",
+    slug: "art-portfolio",
+    tech: [
+      {
+        category: "Frontend",
+        items: [
+          "React 19 + Vite 7",
+          "Tailwind CSS",
+          "React Router v7",
+          "Framer Motion",
+          "@dnd-kit (drag & drop)",
+          "React Helmet Async",
+          "Lucide React",
+        ],
+      },
+      {
+        category: "Backend & Services",
+        items: [
+          "Supabase (PostgreSQL, Auth, Storage)",
+          "Row Level Security (RLS)",
+          "EmailJS",
+          "Vercel Web Analytics",
+        ],
+      },
+    ],
+    liveUrl: "https://claudiapopescuart.com",
+    githubUrl: "https://github.com/saftaclaudia/art-portfolio",
+    image: artPortfolioImg,
+  },
+
+  {
+    id: "project-2",
     slug: "interactive-resume",
     tech: [
       {
@@ -23,7 +54,7 @@ export const projects: Project[] = [
     image: interactiveResumeImg,
   },
   {
-    id: "project-2",
+    id: "project-3",
     slug: "meditrack",
     tech: [
       {
@@ -63,35 +94,5 @@ export const projects: Project[] = [
     liveUrl: "https://meditrack-app-six.vercel.app",
     githubUrl: "https://github.com/saftaclaudia/meditrack-app",
     image: meditrackImg,
-  },
-  {
-    id: "project-3",
-    slug: "art-portfolio",
-    tech: [
-      {
-        category: "Frontend",
-        items: [
-          "React 19 + Vite 7",
-          "Tailwind CSS",
-          "React Router v7",
-          "Framer Motion",
-          "@dnd-kit (drag & drop)",
-          "React Helmet Async",
-          "Lucide React",
-        ],
-      },
-      {
-        category: "Backend & Services",
-        items: [
-          "Supabase (PostgreSQL, Auth, Storage)",
-          "Row Level Security (RLS)",
-          "EmailJS",
-          "Vercel Web Analytics",
-        ],
-      },
-    ],
-    liveUrl: "https://claudiapopescuart.com",
-    githubUrl: "https://github.com/saftaclaudia/art-portfolio",
-    image: artPortfolioImg,
   },
 ];

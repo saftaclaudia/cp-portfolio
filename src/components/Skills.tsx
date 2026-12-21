@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
+import type { IconType } from "react-icons";
 import {
   SiReact,
   SiTypescript,
@@ -7,19 +8,66 @@ import {
   SiTailwindcss,
   SiHtml5,
   SiCss,
+  SiRedux,
+  SiReactrouter,
+  SiFramer,
   SiNodedotjs,
+  SiExpress,
+  SiMongodb,
+  SiSupabase,
+  SiPostgresql,
+  SiJsonwebtokens,
   SiGit,
+  SiGithub,
+  SiVite,
+  SiVercel,
 } from "react-icons/si";
+import { Code2, Server, Wrench } from "lucide-react";
 
-const skills = [
-  { icon: SiReact, label: "React" },
-  { icon: SiTypescript, label: "TypeScript" },
-  { icon: SiJavascript, label: "JavaScript" },
-  { icon: SiTailwindcss, label: "Tailwind CSS" },
-  { icon: SiHtml5, label: "HTML5" },
-  { icon: SiCss, label: "CSS3" },
-  { icon: SiNodedotjs, label: "Node.js" },
-  { icon: SiGit, label: "Git" },
+interface SkillGroup {
+  key: "frontend" | "backend" | "tools";
+  icon: typeof Code2;
+  items: { icon: IconType; label: string }[];
+}
+
+const skillGroups: SkillGroup[] = [
+  {
+    key: "frontend",
+    icon: Code2,
+    items: [
+      { icon: SiReact, label: "React" },
+      { icon: SiTypescript, label: "TypeScript" },
+      { icon: SiJavascript, label: "JavaScript" },
+      { icon: SiHtml5, label: "HTML5" },
+      { icon: SiCss, label: "CSS3" },
+      { icon: SiTailwindcss, label: "Tailwind CSS" },
+      { icon: SiRedux, label: "Redux Toolkit" },
+      { icon: SiReactrouter, label: "React Router" },
+      { icon: SiFramer, label: "Framer Motion" },
+    ],
+  },
+  {
+    key: "backend",
+    icon: Server,
+    items: [
+      { icon: SiNodedotjs, label: "Node.js" },
+      { icon: SiExpress, label: "Express" },
+      { icon: SiMongodb, label: "MongoDB" },
+      { icon: SiSupabase, label: "Supabase" },
+      { icon: SiPostgresql, label: "PostgreSQL" },
+      { icon: SiJsonwebtokens, label: "JWT Auth" },
+    ],
+  },
+  {
+    key: "tools",
+    icon: Wrench,
+    items: [
+      { icon: SiGit, label: "Git" },
+      { icon: SiGithub, label: "GitHub" },
+      { icon: SiVite, label: "Vite" },
+      { icon: SiVercel, label: "Vercel" },
+    ],
+  },
 ];
 
 function Skills() {
@@ -57,25 +105,50 @@ function Skills() {
         {t("skills.subtitle")}
       </p>
 
-      <div ref={gridRef} className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-        {skills.map((skill, index) => {
-          const Icon = skill.icon;
+      <div ref={gridRef} className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        {skillGroups.map((group, groupIndex) => {
+          const GroupIcon = group.icon;
           return (
             <div
-              key={skill.label}
+              key={group.key}
               style={
-                inView ? { animationDelay: `${index * 60}ms` } : undefined
+                inView
+                  ? { animationDelay: `${groupIndex * 120}ms` }
+                  : undefined
               }
-              className={`flex flex-col items-center gap-3 p-6 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:border-mint-500 dark:hover:border-mint-500 hover:-translate-y-1 hover:shadow-lg dark:hover:shadow-mint-700/20 transition-all duration-300 ${
+              className={`p-6 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 ${
                 inView
                   ? "animate-[fade-in-up_0.5s_ease-out_both]"
                   : "opacity-0"
               }`}
             >
-              <Icon size={32} className="text-mint-700 dark:text-mint-300" />
-              <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
-                {skill.label}
-              </span>
+              <div className="flex items-center gap-3 mb-5">
+                <span className="w-10 h-10 rounded-xl bg-mint-100 dark:bg-gray-800 text-mint-700 dark:text-mint-300 flex items-center justify-center">
+                  <GroupIcon size={20} />
+                </span>
+                <h3 className="text-lg font-bold text-gray-900 dark:text-white">
+                  {t(`skills.groups.${group.key}`)}
+                </h3>
+              </div>
+
+              <ul className="flex flex-wrap gap-2">
+                {group.items.map((skill) => {
+                  const Icon = skill.icon;
+                  return (
+                    <li
+                      key={skill.label}
+                      className="flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-950 text-sm font-medium text-gray-700 dark:text-gray-300 hover:border-mint-500 dark:hover:border-mint-500 hover:-translate-y-0.5 transition-all duration-200"
+                    >
+                      <Icon
+                        size={16}
+                        aria-hidden
+                        className="text-mint-700 dark:text-mint-300"
+                      />
+                      {skill.label}
+                    </li>
+                  );
+                })}
+              </ul>
             </div>
           );
         })}

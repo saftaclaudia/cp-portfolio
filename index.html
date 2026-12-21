@@ -31,6 +31,17 @@
       content="Clean, responsive web applications with React and TypeScript."
     />
     <meta name="twitter:image" content="https://claudiapopescu-portfolio.vercel.app/og-image.png" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var dark = saved
+            ? saved === "dark"
+            : window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (dark) document.documentElement.classList.add("dark");
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

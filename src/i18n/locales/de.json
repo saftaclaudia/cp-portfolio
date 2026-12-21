@@ -18,7 +18,12 @@
   "skills": {
     "eyebrow": "Meine Werkzeuge",
     "title": "Skills & Technologien",
-    "subtitle": "Die Tools und Technologien, mit denen ich saubere, responsive Webanwendungen entwickle."
+    "subtitle": "Die Tools und Technologien, mit denen ich saubere, responsive Webanwendungen entwickle.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend & Daten",
+      "tools": "Tools & Deployment"
+    }
   },
   "contact": {
     "eyebrow": "Kontakt",
@@ -67,5 +72,10 @@
     "toggleTheme": "Dunkelmodus umschalten",
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schließen"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "backHome": "Zur Startseite"
   }
 }

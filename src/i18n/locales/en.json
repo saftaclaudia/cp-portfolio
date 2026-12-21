@@ -18,7 +18,12 @@
   "skills": {
     "eyebrow": "What I Use",
     "title": "Skills & Tech",
-    "subtitle": "The tools and technologies I use to build clean, responsive web applications."
+    "subtitle": "The tools and technologies I use to build clean, responsive web applications.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend & Data",
+      "tools": "Tools & Deployment"
+    }
   },
   "contact": {
     "eyebrow": "Contact",
@@ -67,5 +72,10 @@
     "toggleTheme": "Toggle dark mode",
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to home"
   }
 }
