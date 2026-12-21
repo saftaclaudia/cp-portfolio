@@ -99,7 +99,7 @@ function ProjectDetailPage() {
         <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-4">
           {t(`projects.${project.slug}.title`)}
         </h1>
-        <p className="text-gray-600 dark:text-gray-400 text-lg leading-relaxed mb-8">
+        <p className="max-w-3xl text-gray-600 dark:text-gray-400 text-lg leading-relaxed mb-8">
           {t(`projects.${project.slug}.description`)}
         </p>
 
@@ -158,7 +158,7 @@ function ProjectDetailPage() {
 
       <section className="mb-14">
         <SectionTitle>{t("projectDetail.context")}</SectionTitle>
-        <p className="text-gray-700 dark:text-gray-300 text-lg leading-relaxed">
+        <p className="max-w-3xl text-gray-700 dark:text-gray-300 text-lg leading-relaxed">
           {t(`${base}.context`)}
         </p>
       </section>

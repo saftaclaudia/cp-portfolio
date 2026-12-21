@@ -7,7 +7,7 @@ function NotFoundPage() {
 
   return (
     <section className="max-w-2xl mx-auto px-8 py-32 text-center">
-      <p className="text-8xl font-extrabold tracking-tight bg-gradient-to-r from-mint-500 to-coral-500 bg-clip-text text-transparent mb-6">
+      <p className="text-8xl font-extrabold tracking-tight bg-gradient-to-r from-mint-800 to-mint-500 dark:from-mint-300 dark:to-mint-500 bg-clip-text text-transparent mb-6">
         404
       </p>
       <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-3">

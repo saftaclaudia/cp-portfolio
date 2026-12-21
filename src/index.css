@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  h1,
+  h2 {
+    @apply tracking-tight;
+  }
+}
+
 @keyframes fade-in-up {
   from {
     opacity: 0;

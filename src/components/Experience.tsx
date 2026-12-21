@@ -28,12 +28,12 @@ function Timeline({
         {title}
       </h3>
 
-      <ol className="relative border-l-2 border-gray-200 dark:border-gray-800 ml-5 space-y-10">
+      <ol className="relative border-l-2 border-gray-200 dark:border-gray-700 ml-5 space-y-10">
         {entries.map((entry) => (
           <li key={entry.role + entry.period} className="relative pl-8">
             <span
               aria-hidden
-              className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-mint-500 ring-4 ring-gray-50 dark:ring-gray-950"
+              className="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-mint-500 ring-4 ring-white dark:ring-gray-900"
             />
             <p className="text-sm font-semibold text-mint-800 dark:text-mint-300 mb-1">
               {entry.period}

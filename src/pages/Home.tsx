@@ -11,7 +11,9 @@ function Home() {
       <Hero />
       <About />
       <Projects />
-      <Experience />
+      <div className="bg-white dark:bg-gray-900 border-y border-gray-200 dark:border-gray-800">
+        <Experience />
+      </div>
       <Skills />
       <HireCta />
     </>
