@@ -88,13 +88,14 @@ function SocialLinks() {
 }
 
 function LanguageToggle() {
+  const { t } = useTranslation();
   const { language, toggleLanguage } = useLanguage();
 
   return (
     <button
       onClick={toggleLanguage}
       className="rounded-sm flex items-center gap-1 text-gray-700 dark:text-gray-300 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
-      aria-label="Toggle language"
+      aria-label={t("a11y.toggleLanguage")}
     >
       <Globe size={20} />
       <span className="text-xs font-medium">
@@ -105,13 +106,14 @@ function LanguageToggle() {
 }
 
 function ThemeToggle() {
+  const { t } = useTranslation();
   const { isDark, toggleTheme } = useTheme();
 
   return (
     <button
       onClick={toggleTheme}
       className="rounded-sm text-gray-700 dark:text-gray-300 hover:text-mint-700 dark:hover:text-mint-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500 transition-colors"
-      aria-label="Toggle theme"
+      aria-label={t("a11y.toggleTheme")}
     >
       {isDark ? <Sun size={20} /> : <Moon size={20} />}
     </button>
@@ -119,6 +121,7 @@ function ThemeToggle() {
 }
 
 function Header() {
+  const { t } = useTranslation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
@@ -127,7 +130,7 @@ function Header() {
         <Logo />
         <button
           onClick={() => setIsMenuOpen(!isMenuOpen)}
-          aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+          aria-label={isMenuOpen ? t("a11y.closeMenu") : t("a11y.openMenu")}
           className="rounded-sm text-gray-900 dark:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-500"
         >
           {isMenuOpen ? <X size={24} /> : <Menu size={24} />}

@@ -61,5 +61,11 @@
       "description": "Ein vollständiges Kunstportfolio und Online-Shop für Original-Aquarell-, Acryl- und Digitalmalereien, erreichbar unter einer eigenen Domain. Besucher können die Galerie nach Technik filtern, jedes Kunstwerk mit mehreren Bildern und Rahmenoptionen ansehen und direkt über die Seite bestellen – mit automatischer Bestätigungs-E-Mail. Enthält Spamschutz ohne Captcha, SEO mit strukturierten Daten und ein passwortgeschütztes Admin-Panel mit Bild-Upload, automatischen Vorschaubildern und Drag-and-Drop-Sortierung."
     }
   },
-  "a11y": { "backToTop": "Nach oben" }
+  "a11y": {
+    "backToTop": "Nach oben",
+    "toggleLanguage": "Sprache wechseln",
+    "toggleTheme": "Dunkelmodus umschalten",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
+  }
 }

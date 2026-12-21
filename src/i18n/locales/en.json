@@ -61,5 +61,11 @@
       "description": "A complete art portfolio and online shop for original watercolor, acrylic, and digital paintings, live at its own domain. Visitors can filter the gallery by medium, view each artwork with multiple images and framing options, and order directly through the site, receiving an automatic confirmation email. Includes captcha-free spam protection, SEO with structured data, and a password-protected admin panel with image uploads, automatic thumbnails, and drag-and-drop reordering."
     }
   },
-  "a11y": { "backToTop": "Back to top" }
+  "a11y": {
+    "backToTop": "Back to top",
+    "toggleLanguage": "Switch language",
+    "toggleTheme": "Toggle dark mode",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  }
 }
