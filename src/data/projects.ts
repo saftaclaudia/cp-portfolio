@@ -71,7 +71,7 @@ export const projects: Project[] = [
       {
         category: "Frontend",
         items: [
-          "React 19 + Vite",
+          "React 19 + Vite 7",
           "Tailwind CSS",
           "React Router v7",
           "Framer Motion",
@@ -86,10 +86,11 @@ export const projects: Project[] = [
           "Supabase (PostgreSQL, Auth, Storage)",
           "Row Level Security (RLS)",
           "EmailJS",
+          "Vercel Web Analytics",
         ],
       },
     ],
-    liveUrl: "https://art-portfolio-smoky.vercel.app",
+    liveUrl: "https://claudiapopescuart.com",
     githubUrl: "https://github.com/saftaclaudia/art-portfolio",
     image: artPortfolioImg,
   },
