@@ -35,10 +35,15 @@ function Hero() {
               />
               <text
                 className="fill-gray-700 dark:fill-gray-300"
-                style={{ fontSize: "7.5px", letterSpacing: "1px" }}
+                style={{ fontSize: "7.5px" }}
               >
-                <textPath href="#badge-circle">
-                  {t("hero.badge")} • {t("hero.badge")} •
+                {/* textLength = circle circumference (2π·38), so the text fills the ring exactly in any language */}
+                <textPath
+                  href="#badge-circle"
+                  textLength="238"
+                  lengthAdjust="spacing"
+                >
+                  {t("hero.badge")} •{" "}
                 </textPath>
               </text>
             </svg>
@@ -57,14 +62,14 @@ function Hero() {
             </span>
           </div>
 
-          <div className="absolute top-6 -left-6 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-full pl-2.5 pr-4 py-2 shadow-md flex items-center gap-2 hidden sm:flex">
+          <div className="absolute top-6 -left-6 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-full pl-2.5 pr-4 py-2 shadow-md hidden sm:flex items-center gap-2">
             <SiReact size={16} className="text-mint-700 dark:text-mint-300" />
             <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
               React
             </span>
           </div>
 
-          <div className="absolute bottom-8 -right-6 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-full pl-2.5 pr-4 py-2 shadow-md flex items-center gap-2 hidden sm:flex">
+          <div className="absolute bottom-8 -right-6 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-full pl-2.5 pr-4 py-2 shadow-md hidden sm:flex items-center gap-2">
             <SiTypescript
               size={16}
               className="text-mint-700 dark:text-mint-300"
