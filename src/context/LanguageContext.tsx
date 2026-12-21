@@ -14,6 +14,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     i18n.changeLanguage(language);
     localStorage.setItem("language", language);
+    document.documentElement.lang = language;
   }, [language, i18n]);
 
   const toggleLanguage = () => {

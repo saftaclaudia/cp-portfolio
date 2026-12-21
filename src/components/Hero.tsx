@@ -91,7 +91,7 @@ function Hero() {
 
           <div className="flex items-center gap-6">
             <a
-              href="https://saftaclaudia.github.io/interactive-resume/"
+              href="https://interactive-resume-ochre.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-coral-500 text-white px-7 py-3.5 rounded-lg font-medium hover:bg-coral-700 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-mint-500 dark:focus-visible:ring-offset-mint-700 transition-all duration-200 inline-block shadow-lg shadow-coral-500/30"

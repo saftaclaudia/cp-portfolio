@@ -23,12 +23,13 @@ function Contact() {
     message: "",
   });
   const [errors, setErrors] = useState<FormErrors>({});
-  const [isSubmited, setIsSubited] = useState(false);
+  const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSending, setIsSending] = useState(false);
   const [sendError, setSendError] = useState(false);
 
   const handleChange = (field: keyof FormData, value: string) => {
     setFormData((prev) => ({ ...prev, [field]: value }));
+    setIsSubmitted(false);
   };
 
   const validate = (): boolean => {
@@ -71,7 +72,7 @@ function Contact() {
         },
         import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
       );
-      setIsSubited(true);
+      setIsSubmitted(true);
       setFormData({ name: "", email: "", message: "" });
     } catch (error) {
       console.error("EmailJS error:", error);
@@ -94,7 +95,7 @@ function Contact() {
       </p>
 
       <div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl shadow-xl p-8 sm:p-10">
-        {isSubmited && (
+        {isSubmitted && (
           <div className="bg-mint-100 dark:bg-gray-800 text-mint-700 dark:text-mint-300 px-4 py-3 rounded-lg mb-6 text-center">
             {t("contact.success")}
           </div>
