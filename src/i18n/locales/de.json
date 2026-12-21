@@ -3,17 +3,18 @@
     "home": "Startseite",
     "skills": "Kenntnisse",
     "projects": "Projekte",
-    "contact": "Kontakt"
+    "contact": "Kontakt",
+    "about": "Über mich"
   },
   "hero": {
     "greeting": "Hallo, ich bin",
     "name": "Claudia Popescu",
     "title": "Frontend-Entwickler",
-    "description": "Ich entwickle saubere, responsive Webanwendungen mit React und TypeScript.",
+    "description": "Ich entwickle barrierearme, responsive Web-Apps mit React und TypeScript – mit Praktikumserfahrung im Fintech-Bereich und Full-Stack-Projekten, die live in Produktion laufen.",
     "resume": "Lebenslauf",
     "downloadCv": "Lebenslauf herunterladen",
     "badge": "Frontend-Entwickler • React-Enthusiast",
-    "available": "Verfügbar für neue Projekte"
+    "available": "Offen für Junior-Stellen & Praktika"
   },
   "skills": {
     "eyebrow": "Meine Werkzeuge",
@@ -28,7 +29,7 @@
   "contact": {
     "eyebrow": "Kontakt",
     "title": "Kontakt aufnehmen",
-    "subtitle": "Hast du ein Projekt im Kopf oder möchtest einfach Hallo sagen? Schick mir eine Nachricht.",
+    "subtitle": "Sie suchen jemanden für eine Junior-Stelle, ein Praktikum oder ein ehrenamtliches Projekt? Schreiben Sie mir – ich antworte meist innerhalb eines Tages.",
     "name": "Name",
     "email": "E-Mail",
     "message": "Nachricht",
@@ -49,21 +50,165 @@
     "eyebrow": "Projekt",
     "back": "Zurück zu den Projekten",
     "viewCode": "Code ansehen",
-    "liveDemo": "Live-Demo"
+    "liveDemo": "Live-Demo",
+    "year": "Jahr",
+    "role": "Rolle",
+    "type": "Art",
+    "context": "Die Ausgangslage",
+    "built": "Was ich gebaut habe",
+    "challenges": "Gelöste Probleme",
+    "learned": "Was ich gelernt habe",
+    "tech": "Tech-Stack",
+    "next": "Nächstes Projekt"
   },
   "projects": {
     "eyebrow": "Meine Arbeit",
     "interactive-resume": {
       "title": "Interaktiver Lebenslauf",
-      "description": "Dieses Projekt ist ein moderner, interaktiver Lebenslauf als Single-Page-Webanwendung. Es kombiniert sauberes UI-Design mit dynamischem JavaScript-Verhalten für ein ansprechendes Nutzererlebnis."
+      "description": "Dieses Projekt ist ein moderner, interaktiver Lebenslauf als Single-Page-Webanwendung. Es kombiniert sauberes UI-Design mit dynamischem JavaScript-Verhalten für ein ansprechendes Nutzererlebnis.",
+      "caseStudy": {
+        "role": "Eigenes Projekt",
+        "type": "Website ohne Framework",
+        "context": "Bevor ich mit Frameworks weitergemacht habe, wollte ich zeigen, dass ich die Grundlagen beherrsche: ein lebendiger Lebenslauf, nur mit HTML, CSS und reinem JavaScript gebaut.",
+        "built": [
+          "Beim Scrollen eingeblendete Abschnitte und animierte Skill-Balken mit IntersectionObserver",
+          "Dynamische Navigationsleiste, Skill-Tooltips, dezenter Parallax-Effekt und ein Cursor-Glow auf dem Desktop",
+          "Ein anpassbares Designsystem auf Basis von CSS Custom Properties",
+          "Ein druckfreundliches Stylesheet und ein Lebenslauf als PDF zum Herunterladen"
+        ],
+        "challenges": [
+          {
+            "title": "Flüssige Animationen, gute Performance",
+            "text": "Statt auf jedes Scroll-Event zu reagieren, startet IntersectionObserver jede Animation erst, wenn ihr Abschnitt sichtbar wird."
+          },
+          {
+            "title": "Bewegung, die Rücksicht nimmt",
+            "text": "Die Effekte prüfen per matchMedia Hover-Unterstützung und prefers-reduced-motion – Touch-Nutzer und bewegungsempfindliche Menschen sehen eine ruhige Version."
+          }
+        ],
+        "learned": [
+          "Wie DOM, Events und Browser-APIs unter React funktionieren",
+          "Progressive Enhancement: Die Seite funktioniert zuerst, Effekte kommen obendrauf"
+        ],
+        "stats": [
+          {
+            "value": "0",
+            "label": "Abhängigkeiten"
+          },
+          {
+            "value": "100%",
+            "label": "responsiv"
+          }
+        ]
+      }
     },
     "meditrack": {
       "title": "MediTrack",
-      "description": "MediTrack ist eine Full-Stack-Webanwendung für Frauen 40+, um die Gesundheit selbst in die Hand zu nehmen — empfohlene medizinische Untersuchungen verfolgen, Termine verwalten, tägliche Ernährung überwachen, körperliche Aktivität protokollieren und Trinkziele im Blick behalten."
+      "description": "MediTrack ist eine Full-Stack-Webanwendung für Frauen 40+, um die Gesundheit selbst in die Hand zu nehmen — empfohlene medizinische Untersuchungen verfolgen, Termine verwalten, tägliche Ernährung überwachen, körperliche Aktivität protokollieren und Trinkziele im Blick behalten.",
+      "caseStudy": {
+        "role": "Allein – Design, Frontend & Backend",
+        "type": "Full-Stack-Web-App",
+        "context": "Frauen über 40 wird eine wachsende Zahl an Vorsorgeuntersuchungen empfohlen – gleichzeitig werden Ernährung, Trinkmenge und Bewegung wichtiger. Diese Informationen sind meist über Apps, Notizen und Papierbefunde verstreut. Ich wollte einen ruhigen, einfach zu bedienenden Ort für all das schaffen.",
+        "built": [
+          "Sechs Funktionsmodule: Untersuchungen, Ernährung, Wasser, Gewicht, Aktivität und Rezepte",
+          "Untersuchungs-Tracking mit Status-Badges (erledigt, bald, geplant, überfällig), Dokument-Uploads, CSV-Export und Druckansicht",
+          "Ernährungsprotokoll mit Lebensmitteldatenbank, Makro-Tracking, täglichem Kalorienring, Mahlzeitvorlagen und Favoriten",
+          "Sichere Konten: E-Mail-Verifizierung, Passwort-Reset, Google-Anmeldung, JWT-geschützte REST-API und Rate Limiting",
+          "Smarte Benachrichtigungen aus 7 geplanten Hintergrundjobs, mit individuellen Einstellungen",
+          "Komplette Oberfläche auf Rumänisch, Englisch und Deutsch, Dark/Light-Theme und mobiles Layout mit unterer Navigation"
+        ],
+        "challenges": [
+          {
+            "title": "Das passende State-Tool wählen",
+            "text": "Globale Daten wie der angemeldete Nutzer und Benachrichtigungen liegen in Redux Toolkit, kleiner lokaler UI-State in Zustand – jedes Tool dort, wo es passt, statt alles in einen Store zu zwingen."
+          },
+          {
+            "title": "Erinnerungen ohne Klick",
+            "text": "Erinnerungen an Untersuchungen, Mahlzeiten und Wasser sollten auch erscheinen, wenn niemand die App bedient. Ich habe sie als node-cron-Jobs auf dem Server umgesetzt, die Benachrichtigungen erzeugen; die App zeigt sie mit einem Ungelesen-Badge an."
+          },
+          {
+            "title": "Grenzen des echten Hostings",
+            "text": "Die API läuft auf einem kostenlosen Tarif, der bei Inaktivität schläft – die erste Anfrage kann daher dauern. Das habe ich für Tester klar dokumentiert und CORS auf die exakten Produktions-Domains beschränkt."
+          }
+        ],
+        "learned": [
+          "Eine REST-API über 9 Ressourcenbereiche entwerfen und aus React mit typisierten Requests nutzen",
+          "Authentifizierung von A bis Z: Passwort-Hashing, Tokens, E-Mail-Abläufe und OAuth",
+          "Eine große React- + TypeScript-Codebasis in Funktionsmodule gliedern"
+        ],
+        "stats": [
+          {
+            "value": "6",
+            "label": "Funktionsmodule"
+          },
+          {
+            "value": "3",
+            "label": "Sprachen"
+          },
+          {
+            "value": "9",
+            "label": "API-Ressourcenbereiche"
+          },
+          {
+            "value": "7",
+            "label": "geplante Jobs"
+          }
+        ]
+      }
     },
     "art-portfolio": {
       "title": "Kunstportfolio & Shop",
-      "description": "Ein vollständiges Kunstportfolio und Online-Shop für Original-Aquarell-, Acryl- und Digitalmalereien, erreichbar unter einer eigenen Domain. Besucher können die Galerie nach Technik filtern, jedes Kunstwerk mit mehreren Bildern und Rahmenoptionen ansehen und direkt über die Seite bestellen – mit automatischer Bestätigungs-E-Mail. Enthält Spamschutz ohne Captcha, SEO mit strukturierten Daten und ein passwortgeschütztes Admin-Panel mit Bild-Upload, automatischen Vorschaubildern und Drag-and-Drop-Sortierung."
+      "description": "Ein vollständiges Kunstportfolio und Online-Shop für Original-Aquarell-, Acryl- und Digitalmalereien, erreichbar unter einer eigenen Domain. Besucher können die Galerie nach Technik filtern, jedes Kunstwerk mit mehreren Bildern und Rahmenoptionen ansehen und direkt über die Seite bestellen – mit automatischer Bestätigungs-E-Mail. Enthält Spamschutz ohne Captcha, SEO mit strukturierten Daten und ein passwortgeschütztes Admin-Panel mit Bild-Upload, automatischen Vorschaubildern und Drag-and-Drop-Sortierung.",
+      "caseStudy": {
+        "role": "Allein – Design, Entwicklung & Inhalte",
+        "type": "Online-Shop mit Admin-Bereich",
+        "context": "Ich male mit Aquarell, Acryl und digital und wollte einen echten Ort, um meine Bilder zu zeigen und zu verkaufen – kein Template, sondern einen Shop, den ich vollständig selbst kontrolliere und in dem neue Bilder ohne eine Zeile Code hinzugefügt werden können.",
+        "built": [
+          "Galerie mit Filter nach Technik und teilbare Produktseiten mit Bilderkarussell, Lightbox und Rahmenoptionen",
+          "Warenkorb und Bestellung per E-Mail, mit automatischer Bestätigungs-E-Mail an die Käufer",
+          "Passwortgeschützter Admin-Bereich zum Hochladen, Bearbeiten und Sortieren der Bilder per Drag-and-Drop",
+          "Supabase-Backend mit Row Level Security: Lesen darf jeder, Schreiben nur der Admin",
+          "SEO mit Meta-Tags pro Seite, strukturierten Produktdaten, Sitemap und Link-Vorschauen",
+          "Eigene Domain, datenschutzfreundliche Analytics und automatische Deployments bei jedem Push"
+        ],
+        "challenges": [
+          {
+            "title": "Eine zu schwere Galerie",
+            "text": "Bilder in voller Größe ließen die Galerie rund 21 MB laden. Beim Hochladen erzeugt der Browser jetzt kleine WebP-Kopien, die in den Listen verwendet werden – damit sind es nur noch etwa 2,4 MB."
+          },
+          {
+            "title": "Link-Vorschauen für eine Single-Page-App",
+            "text": "Soziale Netzwerke führen kein JavaScript aus, geteilte Links hatten daher leere Vorschauen. Ein Build-Skript rendert nun jede Seite mit eigenem Titel, Beschreibung und Bild vor, und ein Datenbank-Trigger baut die Seite neu, sobald sich ein Bild ändert."
+          },
+          {
+            "title": "Spamschutz ohne Captcha",
+            "text": "Ein verstecktes Honeypot-Feld und eine Mindest-Ausfüllzeit stoppen Bots – echte Besucher bemerken davon nichts."
+          }
+        ],
+        "learned": [
+          "Arbeiten mit einem Backend-as-a-Service: Authentifizierung, Dateispeicher und Sicherheitsrichtlinien der Datenbank",
+          "Die Performance- und SEO-Abwägungen einer clientseitig gerenderten App",
+          "Ein Pull-Request-Workflow: Das Projekt ist über mehr als 50 kleine, fokussierte PRs gewachsen"
+        ],
+        "stats": [
+          {
+            "value": "−89%",
+            "label": "Downloadgröße der Galerie"
+          },
+          {
+            "value": "50+",
+            "label": "gemergte Pull Requests"
+          },
+          {
+            "value": "150+",
+            "label": "Commits"
+          },
+          {
+            "value": "Live",
+            "label": "mit eigener Domain"
+          }
+        ]
+      }
     }
   },
   "a11y": {
@@ -77,5 +222,148 @@
     "title": "Seite nicht gefunden",
     "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
     "backHome": "Zur Startseite"
+  },
+  "about": {
+    "eyebrow": "Über mich",
+    "title": "Von der Psychologie zur Frontend-Entwicklung",
+    "paragraphs": [
+      "Ich bin Frontend-Entwicklerin mit einem Hintergrund in Organisationspsychologie. Jahrelange Arbeit mit Menschen – und nebenbei die Betreuung der Website einer öffentlichen Einrichtung – haben mich neugierig gemacht, wie gute Oberflächen entstehen. Aus dieser Neugier habe ich einen neuen Beruf gemacht.",
+      "2025 habe ich das akkreditierte Frontend-Developer-Programm bei SkillBrain abgeschlossen und danach ein Fintech-Praktikum absolviert, in dem ich React- und TypeScript-Features für eine echte Kreditplattform umgesetzt habe – und als eine der leistungsstärksten Praktikantinnen ausgezeichnet wurde.",
+      "Seitdem habe ich eigenständig Full-Stack-Produkte konzipiert, entwickelt und veröffentlicht: eine Gesundheitsplattform für Frauen über 40 und einen Online-Shop für meine Bilder. Mir sind barrierearme, menschenzentrierte Oberflächen wichtig – genau dort treffen sich Psychologie und Frontend."
+    ],
+    "strengths": [
+      {
+        "title": "React-Erfahrung in Produktion",
+        "text": "React-18/19- und TypeScript-Features im Fintech-Praktikum umgesetzt, in enger Zusammenarbeit mit dem Backend-Team."
+      },
+      {
+        "title": "Ich liefere echte Produkte",
+        "text": "Jedes Projekt hier ist live – auf Vercel veröffentlicht, mit Continuous Deployment aus GitHub."
+      },
+      {
+        "title": "Nutzerzentriertes Denken",
+        "text": "Ein Psychologie-Hintergrund, der klare, zugängliche und intuitive Oberflächen prägt."
+      },
+      {
+        "title": "Klare Kommunikation",
+        "text": "Jahrelange Erfahrung darin, komplexe Themen für Nicht-Techniker verständlich zu erklären und teamübergreifend zu arbeiten."
+      }
+    ],
+    "lookingFor": {
+      "title": "Was ich suche",
+      "text": "Einen Ort, an dem ich vom ersten Tag an mitarbeiten und von einem erfahrenen Team weiterlernen kann.",
+      "items": [
+        "Junior Frontend Developer (React)",
+        "Praktikum",
+        "Ehrenamtliche & Open-Source-Projekte"
+      ],
+      "location": "Wohnhaft im Aargau, Schweiz",
+      "cta": "Kontakt aufnehmen",
+      "cv": "Lebenslauf herunterladen",
+      "languagesTitle": "Sprachen",
+      "languages": [
+        {
+          "name": "Englisch",
+          "level": "Verhandlungssicher (beruflich)"
+        },
+        {
+          "name": "Deutsch",
+          "level": "B1 · Intensivkurs an der Klubschule Migros"
+        },
+        {
+          "name": "Rumänisch",
+          "level": "Muttersprache"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Ich empfehle sie ausdrücklich als eine der leistungsstärksten Praktikantinnen.",
+      "author": "Dabu Bogdan",
+      "role": "Informatic M IT – Praktikumsreferenz"
+    }
+  },
+  "experience": {
+    "eyebrow": "Werdegang",
+    "title": "Mein Weg",
+    "subtitle": "Von der Arbeit mit Menschen und im öffentlichen Dienst zur Entwicklung von Webanwendungen.",
+    "workTitle": "Berufserfahrung",
+    "educationTitle": "Ausbildung",
+    "work": [
+      {
+        "period": "Nov. 2025 – Jan. 2026",
+        "role": "Frontend Developer (Praktikum)",
+        "org": "Informatic M IT · Bukarest",
+        "project": "VIVE-CREDIT – Fintech-Kreditplattform",
+        "highlight": "Als eine der leistungsstärksten Praktikantinnen ausgezeichnet",
+        "bullets": [
+          "React-18- und TypeScript-Features über den gesamten Kreditprozess umgesetzt: Onboarding, KYC, Antrag, Risikobewertung und Portfolio",
+          "Wiederverwendbare Komponenten und Custom Hooks; Redux Toolkit für Authentifizierung, Kundendaten und Echtzeit-Benachrichtigungen",
+          "Rollenbasiertes Routing, mehrstufige Formulare mit React Hook Form + Zod und responsive Oberflächen mit Tailwind CSS & shadcn/ui",
+          "Anbindung von Node.js/Express-REST-APIs in enger Zusammenarbeit mit dem Backend-Team"
+        ]
+      },
+      {
+        "period": "2025 – heute",
+        "role": "Full-Stack-Entwicklerin",
+        "org": "Eigene Projekte",
+        "bullets": [
+          "MediTrack, eine Full-Stack-Gesundheitsplattform, sowie einen Kunst-Shop mit eigener Domain konzipiert, entwickelt und veröffentlicht",
+          "Jedes Projekt wird über GitHub mit Continuous Deployment auf Vercel ausgeliefert"
+        ]
+      },
+      {
+        "period": "2007 – Sept. 2026",
+        "role": "Juristische Beraterin",
+        "org": "Stadtverwaltung Timișoara",
+        "bullets": [
+          "Steuerrechtliche Einsprüche und Betreuung der Website der Einrichtung"
+        ]
+      },
+      {
+        "period": "2005 – 2007",
+        "role": "Psychologin",
+        "org": "SC Psi Praxis SRL",
+        "bullets": [
+          "Arbeitsmedizinische Eignungsbeurteilungen und standardisierte Tests"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "period": "Nov. 2026 – Jan. 2027",
+        "role": "Deutsch B1 – Intensivkurs",
+        "org": "Klubschule Migros · Baden",
+        "bullets": [
+          "B1 1/2 (ab Nov. 2026), anschließend B1 2/2 (Dez. 2026 – Jan. 2027)",
+          "Ich verbessere mein Deutsch für den Arbeitsalltag in einem Schweizer Team"
+        ]
+      },
+      {
+        "period": "Mai – Okt. 2025",
+        "role": "Frontend Developer – akkreditiertes Diplom",
+        "org": "SkillBrain",
+        "bullets": [
+          "React, JavaScript, HTML5, CSS3, Komponentenarchitektur, Responsive Design, Git, Vite, Tailwind CSS"
+        ]
+      },
+      {
+        "period": "2005 – 2007",
+        "role": "Master in Organisations- und Managementpsychologie",
+        "org": "West-Universität Timișoara",
+        "bullets": []
+      },
+      {
+        "period": "2001 – 2005",
+        "role": "Bachelor in Psychologie",
+        "org": "West-Universität Timișoara",
+        "bullets": []
+      }
+    ]
+  },
+  "hire": {
+    "title": "Sie suchen eine Junior-React-Entwicklerin?",
+    "text": "Ich bin offen für Junior-Stellen, Praktika und ehrenamtliche Projekte. Lassen Sie uns darüber sprechen, wie ich Ihr Team unterstützen kann.",
+    "cta": "Kontakt aufnehmen",
+    "cv": "Lebenslauf herunterladen"
   }
 }

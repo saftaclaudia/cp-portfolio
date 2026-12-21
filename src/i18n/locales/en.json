@@ -3,17 +3,18 @@
     "home": "Home",
     "skills": "Skills",
     "projects": "Projects",
-    "contact": "Contact"
+    "contact": "Contact",
+    "about": "About"
   },
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Claudia Popescu",
     "title": "Frontend Developer",
-    "description": "I build clean, responsive web applications with React and TypeScript.",
+    "description": "I build accessible, responsive web apps with React and TypeScript — with fintech internship experience and full-stack projects live in production.",
     "resume": "Resume",
     "downloadCv": "Download CV",
     "badge": "Frontend Developer • React Enthusiast",
-    "available": "Available for work"
+    "available": "Open to junior roles & internships"
   },
   "skills": {
     "eyebrow": "What I Use",
@@ -28,7 +29,7 @@
   "contact": {
     "eyebrow": "Contact",
     "title": "Get in touch",
-    "subtitle": "Have a project in mind or just want to say hi? Send me a message.",
+    "subtitle": "Hiring for a junior role or internship, or have a volunteer project? Send me a message — I usually reply within a day.",
     "name": "Name",
     "email": "Email",
     "message": "Message",
@@ -49,21 +50,165 @@
     "eyebrow": "Project",
     "back": "Back to projects",
     "viewCode": "View Code",
-    "liveDemo": "Live Demo"
+    "liveDemo": "Live Demo",
+    "year": "Year",
+    "role": "Role",
+    "type": "Type",
+    "context": "The challenge",
+    "built": "What I built",
+    "challenges": "Problems I solved",
+    "learned": "What I learned",
+    "tech": "Tech stack",
+    "next": "Next project"
   },
   "projects": {
     "eyebrow": "My Work",
     "interactive-resume": {
       "title": "Interactive Resume",
-      "description": "This project is a modern, interactive resume built as a single-page web application. It combines clean UI design with dynamic JavaScript behavior to create an engaging user experience."
+      "description": "This project is a modern, interactive resume built as a single-page web application. It combines clean UI design with dynamic JavaScript behavior to create an engaging user experience.",
+      "caseStudy": {
+        "role": "Solo project",
+        "type": "Website without a framework",
+        "context": "Before moving on to frameworks, I wanted to prove I understand the fundamentals: a resume that feels alive, built only with HTML, CSS and plain JavaScript.",
+        "built": [
+          "Scroll-triggered section reveals and animated skill bars using IntersectionObserver",
+          "Dynamic navbar, skill tooltips, subtle parallax and a cursor glow on desktop",
+          "A themeable design system built on CSS custom properties",
+          "A print-friendly stylesheet and a downloadable PDF resume"
+        ],
+        "challenges": [
+          {
+            "title": "Smooth animations, good performance",
+            "text": "Instead of reacting to every scroll event, IntersectionObserver starts each animation only when its section enters the screen."
+          },
+          {
+            "title": "Motion that respects everyone",
+            "text": "Effects check hover support and prefers-reduced-motion with matchMedia, so touch users and people sensitive to motion get a calm version."
+          }
+        ],
+        "learned": [
+          "How the DOM, events and browser APIs work underneath React",
+          "Progressive enhancement: the page works first, effects are layered on top"
+        ],
+        "stats": [
+          {
+            "value": "0",
+            "label": "dependencies"
+          },
+          {
+            "value": "100%",
+            "label": "responsive"
+          }
+        ]
+      }
     },
     "meditrack": {
       "title": "MediTrack",
-      "description": "MediTrack is a full-stack web application designed for women 40+ to take control of their health — track recommended medical exams, manage appointments, monitor daily nutrition, log physical activity, and stay on top of hydration goals."
+      "description": "MediTrack is a full-stack web application designed for women 40+ to take control of their health — track recommended medical exams, manage appointments, monitor daily nutrition, log physical activity, and stay on top of hydration goals.",
+      "caseStudy": {
+        "role": "Solo — design, frontend & backend",
+        "type": "Full-stack web app",
+        "context": "Women over 40 are advised to follow a growing list of preventive check-ups, while also paying closer attention to nutrition, hydration and activity. That information usually ends up scattered across apps, notes and paper results. I wanted one calm, easy-to-use place for all of it.",
+        "built": [
+          "Six feature modules: medical exams, nutrition, water, weight, activity and recipes",
+          "Exam tracking with status badges (completed, soon, upcoming, overdue), document uploads, CSV export and a print view",
+          "Nutrition log with a food database, macro tracking, a daily calorie ring, meal templates and favourites",
+          "Secure accounts: email verification, password reset, Google sign-in, a JWT-protected REST API and rate limiting",
+          "Smart notifications generated by 7 scheduled background jobs, with per-user preferences",
+          "Full UI in Romanian, English and German, dark/light theme and a mobile layout with bottom navigation"
+        ],
+        "challenges": [
+          {
+            "title": "Choosing the right state tool",
+            "text": "Global data such as the signed-in user and notifications lives in Redux Toolkit, while small, local UI state uses Zustand — each tool where it fits, instead of forcing everything into one store."
+          },
+          {
+            "title": "Reminders without a click",
+            "text": "Exam, meal and water reminders had to appear even when nobody interacts with the app. I built them as node-cron jobs on the server that create notifications, which the app shows with an unread badge."
+          },
+          {
+            "title": "Real-world hosting limits",
+            "text": "The API runs on a free tier that sleeps when idle, so the first request can be slow. I documented this clearly for testers and locked CORS down to the exact production origins."
+          }
+        ],
+        "learned": [
+          "Designing a REST API across 9 resource domains and consuming it from React with typed requests",
+          "Authentication end to end: password hashing, tokens, email flows and OAuth",
+          "Structuring a large React + TypeScript codebase into feature modules"
+        ],
+        "stats": [
+          {
+            "value": "6",
+            "label": "feature modules"
+          },
+          {
+            "value": "3",
+            "label": "languages"
+          },
+          {
+            "value": "9",
+            "label": "API resource domains"
+          },
+          {
+            "value": "7",
+            "label": "scheduled jobs"
+          }
+        ]
+      }
     },
     "art-portfolio": {
       "title": "Art Portfolio & Shop",
-      "description": "A complete art portfolio and online shop for original watercolor, acrylic, and digital paintings, live at its own domain. Visitors can filter the gallery by medium, view each artwork with multiple images and framing options, and order directly through the site, receiving an automatic confirmation email. Includes captcha-free spam protection, SEO with structured data, and a password-protected admin panel with image uploads, automatic thumbnails, and drag-and-drop reordering."
+      "description": "A complete art portfolio and online shop for original watercolor, acrylic, and digital paintings, live at its own domain. Visitors can filter the gallery by medium, view each artwork with multiple images and framing options, and order directly through the site, receiving an automatic confirmation email. Includes captcha-free spam protection, SEO with structured data, and a password-protected admin panel with image uploads, automatic thumbnails, and drag-and-drop reordering.",
+      "caseStudy": {
+        "role": "Solo — design, development & content",
+        "type": "Online shop with admin panel",
+        "context": "I paint in watercolour, acrylic and digital, and I wanted a real place to show and sell my work — not a template, but a shop I fully control, where new paintings can be added without touching any code.",
+        "built": [
+          "Gallery with filters by medium and shareable product pages with an image carousel, lightbox and framing options",
+          "Cart and order-by-email checkout, with an automatic confirmation email to the buyer",
+          "Password-protected admin panel to upload artworks, edit details and reorder them with drag and drop",
+          "Supabase backend with Row Level Security: anyone can read, only the admin can write",
+          "SEO with per-page meta tags, product structured data, a sitemap and link previews",
+          "Custom domain, privacy-friendly analytics and automatic redeploys on every push"
+        ],
+        "challenges": [
+          {
+            "title": "A gallery that was too heavy",
+            "text": "Full-size photos made the gallery download about 21 MB. Small WebP copies are now generated in the browser on upload and used in lists, bringing it down to about 2.4 MB."
+          },
+          {
+            "title": "Link previews for a single-page app",
+            "text": "Social networks don't run JavaScript, so shared links had empty previews. A build script now pre-renders each page with its own title, description and image, and a database trigger rebuilds the site whenever an artwork changes."
+          },
+          {
+            "title": "Spam without a captcha",
+            "text": "A hidden honeypot field and a minimum fill-in time stop bots, while real visitors never see an extra step."
+          }
+        ],
+        "learned": [
+          "Working with a backend-as-a-service: auth, file storage and database security policies",
+          "The performance and SEO trade-offs of a client-rendered app",
+          "A pull-request workflow: the project grew through 50+ small, focused PRs"
+        ],
+        "stats": [
+          {
+            "value": "−89%",
+            "label": "gallery download size"
+          },
+          {
+            "value": "50+",
+            "label": "merged pull requests"
+          },
+          {
+            "value": "150+",
+            "label": "commits"
+          },
+          {
+            "value": "Live",
+            "label": "on a custom domain"
+          }
+        ]
+      }
     }
   },
   "a11y": {
@@ -77,5 +222,148 @@
     "title": "Page not found",
     "description": "The page you're looking for doesn't exist or has been moved.",
     "backHome": "Back to home"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "From psychology to frontend development",
+    "paragraphs": [
+      "I'm a frontend developer with a background in organisational psychology. Years of working with people — and looking after a public institution's website along the way — made me curious about how good interfaces are built, so I turned that curiosity into a new career.",
+      "In 2025 I completed an accredited Frontend Developer programme at SkillBrain, then joined a fintech internship where I shipped React and TypeScript features for a real loan platform and was recognised as one of the top-performing interns.",
+      "Since then I've designed, built and deployed full-stack products on my own: a health platform for women over 40 and a live online shop for my paintings. I care about accessible, human-centred interfaces — understanding users is exactly where psychology and frontend meet."
+    ],
+    "strengths": [
+      {
+        "title": "Production React experience",
+        "text": "React 18/19 and TypeScript features shipped in a fintech internship, working alongside a backend team."
+      },
+      {
+        "title": "I ship real products",
+        "text": "Every project here is live, deployed on Vercel with continuous deployment from GitHub."
+      },
+      {
+        "title": "User-centred thinking",
+        "text": "A psychology background that shapes clear, accessible and intuitive interfaces."
+      },
+      {
+        "title": "Clear communication",
+        "text": "Years of explaining complex topics to non-technical people and working across teams."
+      }
+    ],
+    "lookingFor": {
+      "title": "What I'm looking for",
+      "text": "A place where I can contribute from day one and keep learning from an experienced team.",
+      "items": [
+        "Junior Frontend Developer (React)",
+        "Internship",
+        "Volunteer & open-source projects"
+      ],
+      "location": "Based in Aargau, Switzerland",
+      "cta": "Let's talk",
+      "cv": "Download CV",
+      "languagesTitle": "Languages",
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional working proficiency"
+        },
+        {
+          "name": "German",
+          "level": "B1 · intensive course at Klubschule Migros"
+        },
+        {
+          "name": "Romanian",
+          "level": "Native"
+        }
+      ]
+    },
+    "quote": {
+      "text": "I highly recommend her as one of the top-performing interns.",
+      "author": "Dabu Bogdan",
+      "role": "Informatic M IT — internship reference"
+    }
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "My journey",
+    "subtitle": "From people and public service to building web applications.",
+    "workTitle": "Work",
+    "educationTitle": "Education",
+    "work": [
+      {
+        "period": "Nov 2025 – Jan 2026",
+        "role": "Frontend Developer Intern",
+        "org": "Informatic M IT · Bucharest",
+        "project": "VIVE-CREDIT — fintech loan platform",
+        "highlight": "Recognised as a top-performing intern",
+        "bullets": [
+          "Delivered React 18 + TypeScript features across the full loan lifecycle: onboarding, KYC, application, risk assessment and portfolio",
+          "Built reusable components and custom hooks; Redux Toolkit for auth, client data and real-time notifications",
+          "Role-based routing, multi-step forms with React Hook Form + Zod, and responsive UIs with Tailwind CSS & shadcn/ui",
+          "Integrated Node.js/Express REST APIs in close collaboration with the backend team"
+        ]
+      },
+      {
+        "period": "2025 – present",
+        "role": "Full-Stack Developer",
+        "org": "Personal projects",
+        "bullets": [
+          "Designed, built and deployed MediTrack, a full-stack health platform, and a live art shop on its own domain",
+          "Every project ships through GitHub to Vercel with continuous deployment"
+        ]
+      },
+      {
+        "period": "2007 – Sep 2026",
+        "role": "Legal Advisor",
+        "org": "Timișoara City Hall",
+        "bullets": [
+          "Fiscal appeals and management of the institution's website"
+        ]
+      },
+      {
+        "period": "2005 – 2007",
+        "role": "Psychologist",
+        "org": "SC Psi Praxis SRL",
+        "bullets": [
+          "Occupational health evaluations and standardised testing"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "period": "Nov 2026 – Jan 2027",
+        "role": "German B1 — Intensive Course",
+        "org": "Klubschule Migros · Baden",
+        "bullets": [
+          "B1 1/2 (from Nov 2026) followed by B1 2/2 (Dec 2026 – Jan 2027)",
+          "Improving my German for everyday work in a Swiss team"
+        ]
+      },
+      {
+        "period": "May – Oct 2025",
+        "role": "Frontend Developer — Accredited Diploma",
+        "org": "SkillBrain",
+        "bullets": [
+          "React, JavaScript, HTML5, CSS3, component architecture, responsive design, Git, Vite, Tailwind CSS"
+        ]
+      },
+      {
+        "period": "2005 – 2007",
+        "role": "Master's in Organisational & Management Psychology",
+        "org": "West University of Timișoara",
+        "bullets": []
+      },
+      {
+        "period": "2001 – 2005",
+        "role": "Bachelor's in Psychology",
+        "org": "West University of Timișoara",
+        "bullets": []
+      }
+    ]
+  },
+  "hire": {
+    "title": "Looking for a junior React developer?",
+    "text": "I'm open to junior roles, internships and volunteer projects. Let's talk about how I can help your team.",
+    "cta": "Get in touch",
+    "cv": "Download CV"
   }
 }

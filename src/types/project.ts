@@ -6,6 +6,7 @@ export interface TechGroup {
 export interface Project {
   id: string;
   slug: string;
+  year: string;
   tech: TechGroup[];
   liveUrl?: string;
   githubUrl: string;

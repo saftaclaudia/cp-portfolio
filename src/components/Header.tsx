@@ -17,8 +17,9 @@ const socialLinks = [
 
 const navItems = [
   { to: "/", key: "header.home" },
-  { to: "/#skills", key: "header.skills" },
+  { to: "/#about", key: "header.about" },
   { to: "/#projects", key: "header.projects" },
+  { to: "/#skills", key: "header.skills" },
   { to: "/contact", key: "header.contact" },
 ];
 
