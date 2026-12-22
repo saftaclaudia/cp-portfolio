@@ -55,12 +55,11 @@ export const projects: Project[] = [
       {
         category: "Frontend",
         items: [
-          "React 19 + Vite 7",
+          "Next.js 16 (App Router) + React 19",
+          "Next.js Metadata API (SEO)",
           "Tailwind CSS",
-          "React Router v7",
           "Framer Motion",
           "@dnd-kit (drag & drop)",
-          "React Helmet Async",
           "Lucide React",
         ],
       },

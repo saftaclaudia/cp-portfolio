@@ -168,7 +168,7 @@
           "Warenkorb und Bestellung per E-Mail, mit automatischer Bestätigungs-E-Mail an die Käufer",
           "Passwortgeschützter Admin-Bereich zum Hochladen, Bearbeiten und Sortieren der Bilder per Drag-and-Drop",
           "Supabase-Backend mit Row Level Security: Lesen darf jeder, Schreiben nur der Admin",
-          "SEO mit Meta-Tags pro Seite, strukturierten Produktdaten, Sitemap und Link-Vorschauen",
+          "SEO mit serverseitig gerenderten Meta-Tags für jede Seite, strukturierten Produktdaten, Sitemap und Link-Vorschauen",
           "Eigene Domain, datenschutzfreundliche Analytics und automatische Deployments bei jedem Push"
         ],
         "challenges": [
@@ -177,8 +177,8 @@
             "text": "Bilder in voller Größe ließen die Galerie rund 21 MB laden. Beim Hochladen erzeugt der Browser jetzt kleine WebP-Kopien, die in den Listen verwendet werden – damit sind es nur noch etwa 2,4 MB."
           },
           {
-            "title": "Link-Vorschauen für eine Single-Page-App",
-            "text": "Soziale Netzwerke führen kein JavaScript aus, geteilte Links hatten daher leere Vorschauen. Ein Build-Skript rendert nun jede Seite mit eigenem Titel, Beschreibung und Bild vor, und ein Datenbank-Trigger baut die Seite neu, sobald sich ein Bild ändert."
+            "title": "Link-Vorschauen und der Umstieg auf Next.js",
+            "text": "Soziale Netzwerke führen kein JavaScript aus, daher hatten geteilte Links der ersten, clientseitig gerenderten Version leere Vorschauen. Ein Build-Skript und ein Datenbank-Trigger, der die Seite neu baute, halfen als Umweg. Der Umstieg auf Next.js löste das Problem richtig: Jede Seite und jedes Bild erhält Titel, Beschreibung und Bild jetzt auf dem Server, ganz ohne Build-Skripte oder Neu-Builds."
           },
           {
             "title": "Spamschutz ohne Captcha",
@@ -187,7 +187,7 @@
         ],
         "learned": [
           "Arbeiten mit einem Backend-as-a-Service: Authentifizierung, Dateispeicher und Sicherheitsrichtlinien der Datenbank",
-          "Die Performance- und SEO-Abwägungen einer clientseitig gerenderten App",
+          "Die SEO-Abwägungen einer clientseitig gerenderten App und die schrittweise Migration einer Live-Website auf Next.js",
           "Ein Pull-Request-Workflow: Das Projekt ist über mehr als 50 kleine, fokussierte PRs gewachsen"
         ],
         "stats": [
