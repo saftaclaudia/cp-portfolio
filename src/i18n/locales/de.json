@@ -4,7 +4,8 @@
     "skills": "Kenntnisse",
     "projects": "Projekte",
     "contact": "Kontakt",
-    "about": "Über mich"
+    "about": "Über mich",
+    "experience": "Werdegang"
   },
   "hero": {
     "greeting": "Hallo, ich bin",
@@ -34,9 +35,9 @@
     "email": "E-Mail",
     "message": "Nachricht",
     "send": "Nachricht senden",
-    "success": "Danke! Deine Nachricht wurde gesendet.",
+    "success": "Danke! Ihre Nachricht wurde gesendet.",
     "errorRequired": "Dieses Feld ist erforderlich",
-    "errorEmail": "Bitte gib eine gültige E-Mail-Adresse ein",
+    "errorEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
     "errorSend": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder schreiben Sie mir auf"
   },
   "footer": {

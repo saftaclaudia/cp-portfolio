@@ -114,9 +114,9 @@ function Contact() {
       <p className="text-mint-800 dark:text-mint-300 font-semibold text-sm tracking-wide uppercase text-center mb-3">
         {t("contact.eyebrow")}
       </p>
-      <h2 className="text-4xl font-bold text-gray-900 dark:text-white text-center mb-2">
+      <h1 className="text-4xl font-bold text-gray-900 dark:text-white text-center mb-2">
         {t("contact.title")}
-      </h2>
+      </h1>
       <p className="text-gray-600 dark:text-gray-400 text-center mb-10">
         {t("contact.subtitle")}
       </p>
