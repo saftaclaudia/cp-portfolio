@@ -1,11 +1,16 @@
+import { useTranslation } from "react-i18next";
 import Hero from "../components/Hero";
 import Skills from "../components/Skills";
 import Projects from "../components/Projects";
 import About from "../components/About";
 import Experience from "../components/Experience";
 import HireCta from "../components/HireCta";
+import { usePageMeta } from "../utils/usePageMeta";
 
 function Home() {
+  const { t } = useTranslation();
+  usePageMeta({ description: t("hero.description"), path: "/" });
+
   return (
     <>
       <Hero />

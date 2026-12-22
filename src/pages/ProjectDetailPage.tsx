@@ -8,6 +8,8 @@ import {
 } from "lucide-react";
 import { FaGithub } from "react-icons/fa6";
 import { projects } from "../data/projects";
+import type { Project } from "../types/project";
+import { usePageMeta } from "../utils/usePageMeta";
 import { useTranslation } from "react-i18next";
 import NotFoundPage from "./NotFoundPage";
 
@@ -31,7 +33,6 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
 }
 
 function ProjectDetailPage() {
-  const { t } = useTranslation();
   const { slug } = useParams<{ slug: string }>();
   const projectIndex = projects.findIndex((p) => p.slug === slug);
   const project = projects[projectIndex];
@@ -41,6 +42,23 @@ function ProjectDetailPage() {
   }
 
   const nextProject = projects[(projectIndex + 1) % projects.length];
+  return <ProjectCaseStudy project={project} nextProject={nextProject} />;
+}
+
+function ProjectCaseStudy({
+  project,
+  nextProject,
+}: {
+  project: Project;
+  nextProject: Project;
+}) {
+  const { t } = useTranslation();
+  usePageMeta({
+    title: t(`projects.${project.slug}.title`),
+    description: t(`projects.${project.slug}.description`),
+    path: `/projects/${project.slug}`,
+  });
+
   const base = `projects.${project.slug}.caseStudy`;
   const built = t(`${base}.built`, { returnObjects: true }) as string[];
   const challenges = t(`${base}.challenges`, {
@@ -113,7 +131,7 @@ function ProjectDetailPage() {
               key={item.label}
               className="rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-5 py-4"
             >
-              <dt className="text-xs font-semibold uppercase tracking-wide text-gray-400 dark:text-gray-500 mb-1">
+              <dt className="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400 mb-1">
                 {item.label}
               </dt>
               <dd className="font-semibold text-gray-900 dark:text-white">
@@ -227,7 +245,7 @@ function ProjectDetailPage() {
         <SectionTitle>{t("projectDetail.tech")}</SectionTitle>
         {project.tech.map((group) => (
           <div key={group.category} className="mb-4 last:mb-0">
-            <h3 className="text-xs font-semibold uppercase tracking-wide text-gray-400 dark:text-gray-500 mb-2">
+            <h3 className="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400 mb-2">
               {group.category}
             </h3>
             <div className="flex flex-wrap gap-2">
@@ -254,7 +272,7 @@ function ProjectDetailPage() {
           className="group flex items-center justify-between gap-4 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 hover:border-mint-500 dark:hover:border-mint-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint-700 transition-colors"
         >
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wide text-gray-400 dark:text-gray-500 mb-1">
+            <p className="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400 mb-1">
               {t("projectDetail.next")}
             </p>
             <p className="text-xl font-bold text-gray-900 dark:text-white">

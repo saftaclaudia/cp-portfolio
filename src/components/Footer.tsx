@@ -40,7 +40,7 @@ function Footer() {
               );
             })}
           </div>
-          <p className="text-sm text-gray-400 dark:text-gray-500 flex items-center gap-1.5">
+          <p className="text-sm text-gray-600 dark:text-gray-400 flex items-center gap-1.5">
             {t("footer.madeWith")}
             <Heart size={13} className="text-coral-500 fill-coral-500" />
           </p>

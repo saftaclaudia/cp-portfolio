@@ -66,7 +66,11 @@ function Hero() {
           </div>
 
           <div className="absolute top-6 -left-6 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-full pl-2.5 pr-4 py-2 shadow-md hidden sm:flex items-center gap-2">
-            <SiReact size={16} className="text-mint-800 dark:text-mint-300" />
+            <SiReact
+              size={16}
+              aria-hidden
+              className="text-mint-800 dark:text-mint-300"
+            />
             <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
               React
             </span>
@@ -75,6 +79,7 @@ function Hero() {
           <div className="absolute bottom-8 -right-6 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-full pl-2.5 pr-4 py-2 shadow-md hidden sm:flex items-center gap-2">
             <SiTypescript
               size={16}
+              aria-hidden
               className="text-mint-800 dark:text-mint-300"
             />
             <span className="text-xs font-medium text-gray-700 dark:text-gray-300">

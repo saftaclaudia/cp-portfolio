@@ -1,7 +1,12 @@
-import { useState, type SubmitEvent } from "react";
+import { useEffect, useRef, useState, type SubmitEvent } from "react";
 import { useTranslation } from "react-i18next";
 import emailjs from "@emailjs/browser";
 import { User, Mail, MessageSquare } from "lucide-react";
+
+const LINKEDIN_URL =
+  "https://www.linkedin.com/in/claudia-popescu-frontend-developer/";
+// Nobody fills in the whole form faster than this; bots do.
+const MIN_FILL_TIME_MS = 3000;
 
 interface FormData {
   name: string;
@@ -27,6 +32,13 @@ function Contact() {
   const [isSending, setIsSending] = useState(false);
   const [sendError, setSendError] = useState(false);
 
+  const honeypotRef = useRef<HTMLInputElement>(null);
+  const openedAtRef = useRef(0);
+
+  useEffect(() => {
+    openedAtRef.current = Date.now();
+  }, []);
+
   const handleChange = (field: keyof FormData, value: string) => {
     setFormData((prev) => ({ ...prev, [field]: value }));
     setIsSubmitted(false);
@@ -50,12 +62,25 @@ function Contact() {
     }
 
     setErrors(newErrors);
+    // Move focus to the first invalid field so screen readers announce it.
+    const firstInvalid = Object.keys(newErrors)[0];
+    if (firstInvalid) document.getElementById(firstInvalid)?.focus();
     return Object.keys(newErrors).length === 0;
   };
 
   const handleSubmit = async (e: SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!validate()) return;
+
+    // Show the error instead of a fake success, so that a real visitor caught
+    // by mistake knows the message was not sent.
+    const isLikelyBot =
+      honeypotRef.current?.value !== "" ||
+      Date.now() - openedAtRef.current < MIN_FILL_TIME_MS;
+    if (isLikelyBot) {
+      setSendError(true);
+      return;
+    }
 
     setIsSending(true);
     setSendError(false);
@@ -96,14 +121,29 @@ function Contact() {
 
       <div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl shadow-xl p-8 sm:p-10">
         {isSubmitted && (
-          <div className="bg-mint-100 dark:bg-gray-800 text-mint-800 dark:text-mint-300 px-4 py-3 rounded-lg mb-6 text-center">
+          <div
+            role="status"
+            className="bg-mint-100 dark:bg-gray-800 text-mint-800 dark:text-mint-300 px-4 py-3 rounded-lg mb-6 text-center"
+          >
             {t("contact.success")}
           </div>
         )}
 
         {sendError && (
-          <div className="bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 px-4 py-3 rounded-lg mb-6 text-center">
-            {t("contact.errorSend")}
+          <div
+            role="alert"
+            className="bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 px-4 py-3 rounded-lg mb-6 text-center"
+          >
+            {t("contact.errorSend")}{" "}
+            <a
+              href={LINKEDIN_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium underline underline-offset-2"
+            >
+              LinkedIn
+            </a>
+            .
           </div>
         )}
 
@@ -112,6 +152,16 @@ function Contact() {
           noValidate
           className="flex flex-col gap-5"
         >
+          {/* Honeypot: hidden from people, filled in by bots */}
+          <input
+            ref={honeypotRef}
+            type="text"
+            name="contact_reference"
+            tabIndex={-1}
+            autoComplete="off"
+            aria-hidden
+            className="hidden"
+          />
           <div>
             <label
               htmlFor="name"
@@ -127,13 +177,22 @@ function Contact() {
               <input
                 id="name"
                 type="text"
+                autoComplete="name"
+                aria-required
+                aria-invalid={!!errors.name}
+                aria-describedby={errors.name ? "name-error" : undefined}
                 value={formData.name}
                 onChange={(e) => handleChange("name", e.target.value)}
                 className="w-full pl-11 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 text-gray-900 dark:text-white hover:border-mint-500 dark:hover:border-mint-300 focus:outline-none focus:ring-2 focus:ring-mint-700 focus:border-mint-500 transition-colors"
               />
             </div>
             {errors.name && (
-              <p className="text-red-500 text-sm mt-1">{errors.name}</p>
+              <p
+                id="name-error"
+                className="text-red-700 dark:text-red-400 text-sm mt-1"
+              >
+                {errors.name}
+              </p>
             )}
           </div>
           <div>
@@ -151,13 +210,22 @@ function Contact() {
               <input
                 id="email"
                 type="email"
+                autoComplete="email"
+                aria-required
+                aria-invalid={!!errors.email}
+                aria-describedby={errors.email ? "email-error" : undefined}
                 value={formData.email}
                 onChange={(e) => handleChange("email", e.target.value)}
                 className="w-full pl-11 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 text-gray-900 dark:text-white hover:border-mint-500 dark:hover:border-mint-300 focus:outline-none focus:ring-2 focus:ring-mint-700 focus:border-mint-500 transition-colors"
               />
             </div>
             {errors.email && (
-              <p className="text-red-500 text-sm mt-1">{errors.email}</p>
+              <p
+                id="email-error"
+                className="text-red-700 dark:text-red-400 text-sm mt-1"
+              >
+                {errors.email}
+              </p>
             )}
           </div>
           <div>
@@ -175,13 +243,21 @@ function Contact() {
               <textarea
                 id="message"
                 rows={5}
+                aria-required
+                aria-invalid={!!errors.message}
+                aria-describedby={errors.message ? "message-error" : undefined}
                 value={formData.message}
                 onChange={(e) => handleChange("message", e.target.value)}
                 className="w-full pl-11 pr-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 text-gray-900 dark:text-white hover:border-mint-500 dark:hover:border-mint-300 focus:outline-none focus:ring-2 focus:ring-mint-700 focus:border-mint-500 transition-colors"
               />
             </div>
             {errors.message && (
-              <p className="text-red-500 text-sm mt-1">{errors.message}</p>
+              <p
+                id="message-error"
+                className="text-red-700 dark:text-red-400 text-sm mt-1"
+              >
+                {errors.message}
+              </p>
             )}
           </div>
 

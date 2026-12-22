@@ -37,7 +37,7 @@
     "success": "Thanks! Your message has been sent.",
     "errorRequired": "This field is required",
     "errorEmail": "Please enter a valid email",
-    "errorSend": "Something went wrong. Please try again or email me directly."
+    "errorSend": "Something went wrong. Please try again or message me on"
   },
   "footer": {
     "rights": "All rights reserved.",
