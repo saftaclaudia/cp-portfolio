@@ -90,10 +90,12 @@ function Contact() {
         import.meta.env.VITE_EMAILJS_SERVICE_ID,
         import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
         {
-          from_name: formData.name,
-          from_email: formData.email,
-          message: formData.message,
-          time: new Date().toLocaleString(),
+          // Generic template shared with the art shop (the free EmailJS plan
+          // allows only two), so the subject and full text are written here.
+          name: formData.name,
+          email: formData.email,
+          subject: `Portfolio: new message from ${formData.name}`,
+          message: `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`,
         },
         import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
       );
