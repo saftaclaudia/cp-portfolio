@@ -168,7 +168,7 @@
           "Cart and order-by-email checkout, with an automatic confirmation email to the buyer",
           "Password-protected admin panel to upload artworks, edit details and reorder them with drag and drop",
           "Supabase backend with Row Level Security: anyone can read, only the admin can write",
-          "SEO with per-page meta tags, product structured data, a sitemap and link previews",
+          "SEO with server-rendered meta tags for every page, product structured data, a sitemap and link previews",
           "Custom domain, privacy-friendly analytics and automatic redeploys on every push"
         ],
         "challenges": [
@@ -177,8 +177,8 @@
             "text": "Full-size photos made the gallery download about 21 MB. Small WebP copies are now generated in the browser on upload and used in lists, bringing it down to about 2.4 MB."
           },
           {
-            "title": "Link previews for a single-page app",
-            "text": "Social networks don't run JavaScript, so shared links had empty previews. A build script now pre-renders each page with its own title, description and image, and a database trigger rebuilds the site whenever an artwork changes."
+            "title": "Link previews, then a move to Next.js",
+            "text": "Social networks don't run JavaScript, so shared links of the first, client-rendered version had empty previews. A build script and a database trigger that rebuilt the site worked around it. Migrating to Next.js solved it properly: each page and artwork now gets its title, description and image on the server, with no build scripts or rebuilds."
           },
           {
             "title": "Spam without a captcha",
@@ -187,7 +187,7 @@
         ],
         "learned": [
           "Working with a backend-as-a-service: auth, file storage and database security policies",
-          "The performance and SEO trade-offs of a client-rendered app",
+          "The SEO trade-offs of a client-rendered app, and migrating a live site to Next.js step by step",
           "A pull-request workflow: the project grew through 50+ small, focused PRs"
         ],
         "stats": [
