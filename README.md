@@ -1,26 +1,33 @@
 # Claudia Popescu - Portfolio
 
-Personal portfolio website built with React, TypeScript and Tailwind CSS. Features dark/light mode, EN/DE language switching and a working contact form.
+Personal portfolio website built with React, TypeScript and Tailwind CSS. It presents my experience, skills and projects, with a case-study page for each project, EN/DE language switching, dark/light mode, a downloadable CV and a working contact form.
+
 **Live site:** [claudiapopescu-portfolio.vercel.app](https://claudiapopescu-portfolio.vercel.app/)
 
 ## Features
 
+- 📂 Project case studies: a page per project with overview, features, tech stack, challenges and lessons learned
+- 👩‍💻 About, Experience and Skills sections, plus a hire call-to-action
+- 📄 Downloadable CV (PDF)
 - 🌓 Dark/Light mode (persisted across sessions)
-- 🌐 English/German language switching
+- 🌐 English/German language switching (persisted across sessions)
+- ♿ Accessible colour contrast (WCAG AA) and support for reduced motion
 - 📱 Fully responsive, mobile-friendly navigation
-- ✉️ Working contact form with real email delivery(EmailJS)
-- ⚡️ Smooth scroll navigation between sections
-- 🎨 Custom design with hover interactions and micro-animations
+- ✉️ Working contact form with real email delivery (EmailJS)
+- ⚡️ Smooth scrolling between sections, back-to-top button and a custom 404 page
+- 🔗 Open Graph and Twitter meta tags with a custom share image
 
 ## Tech Stack
 
 - **React 19** + **TypeScript**
-- **Vite** - built tool
-- **Tailwind CSS** - Styling
-- **React Router** -client-side routing
+- **Vite** - build tool
+- **Tailwind CSS** - styling
+- **React Router** - client-side routing
 - **react-i18next** - internationalization
 - **EmailJS** - contact form email delivery
-- **Lucide react** / **react-icons** - icons
+- **Lucide React** / **react-icons** - icons
+- **Plus Jakarta Sans** (Fontsource) - typography
+- **Vercel** - hosting, with automatic deploys from GitHub
 
 ## Getting Started
 
@@ -39,16 +46,21 @@ cp .env.example .env
 npm run dev
 ```
 
+Other scripts: `npm run build` (type-check and production build), `npm run preview` and `npm run lint`.
+
 ## Project structure
 
 ```
+public/               # CV (cv.pdf), share image (og-image.png), favicon
 src/
-├── components/       # Reusable UI components (Header, Hero, Footer, etc.)
-├── context/          # React Context providers (theme, language)
-├── data/             # Static data (projects list)
+├── assets/           # Profile photo and project images
+├── components/       # Page sections and UI (Header, Hero, About, Experience, Skills, Projects, Contact, Footer, etc.)
+├── context/          # React Context providers and hooks (theme, language)
+├── data/             # Project data (projects.ts)
 ├── i18n/             # Translations (en.json, de.json) and i18next config
-├── pages/            # Route-level pages (Home, ContactPage)
+├── pages/            # Route-level pages (Home, ProjectDetailPage, ContactPage, NotFoundPage)
 ├── types/            # Shared TypeScript types
+├── utils/            # Helpers (smooth scrolling)
 ├── App.tsx           # Root component, routing setup
 └── main.tsx          # App entry point
 ```
