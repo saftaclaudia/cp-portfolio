@@ -1,9 +1,14 @@
 import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { usePageMeta } from "../utils/usePageMeta";
 
 function NotFoundPage() {
   const { t } = useTranslation();
+  usePageMeta({
+    title: t("notFound.title"),
+    description: t("notFound.description"),
+  });
 
   return (
     <section className="max-w-2xl mx-auto px-8 py-32 text-center">
