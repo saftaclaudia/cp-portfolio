@@ -19,6 +19,7 @@ const navItems = [
   { to: "/", key: "header.home" },
   { to: "/#about", key: "header.about" },
   { to: "/#projects", key: "header.projects" },
+  { to: "/#experience", key: "header.experience" },
   { to: "/#skills", key: "header.skills" },
   { to: "/contact", key: "header.contact" },
 ];
@@ -127,7 +128,7 @@ function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-gray-50/95 dark:bg-gray-950/95 backdrop-blur-sm transition-colors border-b border-gray-200 dark:border-gray-800">
-      <div className="md:hidden flex items-center justify-between py-4 px-6">
+      <div className="lg:hidden flex items-center justify-between py-4 px-6">
         <Logo />
         <button
           onClick={() => setIsMenuOpen((open) => !open)}
@@ -143,12 +144,12 @@ function Header() {
       <div
         id="mobile-menu"
         inert={!isMenuOpen}
-        className={`md:hidden grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
+        className={`lg:hidden absolute inset-x-0 top-full grid bg-gray-50 dark:bg-gray-950 shadow-lg transition-[grid-template-rows,opacity] duration-300 ease-out ${
           isMenuOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
         }`}
       >
         <div className="overflow-hidden">
-          <div className="flex flex-col gap-5 px-6 pb-6">
+          <div className="flex flex-col gap-5 px-6 py-6 border-b border-gray-200 dark:border-gray-800">
             <NavLinks onNavigate={() => setIsMenuOpen(false)} />
 
             <div className="flex items-center gap-5 pt-4 mt-2 -mx-6 px-6 border-t border-gray-200 dark:border-gray-800">
@@ -160,8 +161,8 @@ function Header() {
         </div>
       </div>
 
-      <div className="hidden md:grid grid-cols-3 items-center py-6 px-8">
-        <nav className="flex gap-6">
+      <div className="hidden lg:grid grid-cols-[auto_1fr_auto] xl:grid-cols-3 items-center py-6 px-8">
+        <nav className="flex gap-6 whitespace-nowrap">
           <NavLinks />
         </nav>
 
