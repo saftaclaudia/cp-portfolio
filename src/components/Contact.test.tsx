@@ -77,6 +77,8 @@ describe("Contact", () => {
 
     await user.click(screen.getByRole("button", { name: "Send message" }));
 
+    expect(emailjs.send).toHaveBeenCalledTimes(1);
+
     expect(await screen.findByRole("alert")).toHaveTextContent(
       "Something went wrong.",
     );
