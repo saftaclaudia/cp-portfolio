@@ -3,7 +3,6 @@ import { MemoryRouter, Route, Routes } from "react-router-dom";
 import ProjectDetailPage from "./ProjectDetailPage";
 import { describe, expect, it } from "vitest";
 import en from "../i18n/locales/en.json";
-import { rename } from "fs";
 
 function renderProject(slug: string) {
   render(
