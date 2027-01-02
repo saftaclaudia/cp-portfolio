@@ -10,11 +10,11 @@
   "hero": {
     "greeting": "Hallo, ich bin",
     "name": "Claudia Popescu",
-    "title": "Frontend-Entwickler",
+    "title": "Frontend-Entwicklerin",
     "description": "Ich entwickle barrierearme, responsive Web-Apps mit React und TypeScript – mit Praktikumserfahrung im Fintech-Bereich und Full-Stack-Projekten, die live in Produktion laufen.",
     "resume": "Lebenslauf",
     "downloadCv": "Lebenslauf herunterladen",
-    "badge": "Frontend-Entwickler • React-Enthusiast",
+    "badge": "Frontend-Entwicklerin • React-Enthusiastin",
     "available": "Offen für Junior-Stellen & Praktika"
   },
   "skills": {
